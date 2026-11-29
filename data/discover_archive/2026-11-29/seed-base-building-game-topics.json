@@ -1,0 +1,294 @@
+{
+ "cat": 8,
+ "date": "2026-11-29",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/g/11rb9k_443",
+   "rise": null,
+   "title": "V Rising",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05l9r9",
+   "rise": null,
+   "title": "Cooperative video game",
+   "type": "Gameplay"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11fklqqs46",
+   "rise": null,
+   "title": "Satisfactory",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07z4p",
+   "rise": null,
+   "title": "Video",
+   "type": "Format"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c5g7",
+   "rise": null,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0gw_1n4",
+   "rise": null,
+   "title": "Project Zomboid",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0sghnxp",
+   "rise": null,
+   "title": "DayZ",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/027lnzs",
+   "rise": null,
+   "title": "iPhone",
+   "type": "Smartphone"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01h6rj",
+   "rise": null,
+   "title": "Armed forces",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0wxtk35",
+   "rise": null,
+   "title": "7 Days to Die",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0pd7",
+   "rise": null,
+   "title": "Army",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/013c9xk7",
+   "rise": null,
+   "title": "ARK: Survival Evolved",
+   "type": "Survival game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/02lzy0",
+   "rise": 200,
+   "title": "Massively multiplayer online game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0zm_2_r",
+   "rise": 180,
+   "title": "Rust",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11rfsctfg_",
+   "rise": 180,
+   "title": "Palworld",
+   "type": "Survival game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/02psyd2",
+   "rise": 110,
+   "title": "Zombie",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/02x9hs",
+   "rise": 100,
+   "title": "Shooter game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03qcgj7",
+   "rise": 70,
+   "title": "Tower defense",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/02hjn4",
+   "rise": 60,
+   "title": "Single-player video game",
+   "type": "Gameplay"
+  }
+ ],
+ "seed": "base building game",
+ "top": [
+  {
+   "mid": "/g/11szc75bst",
+   "score": 100,
+   "title": "Base building",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01mw1",
+   "score": 58,
+   "title": "Video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0cgh4",
+   "score": 47,
+   "title": "Building",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02psyd2",
+   "score": 26,
+   "title": "Zombie",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11my1t41tp",
+   "score": 25,
+   "title": "good",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11bvsrjh30",
+   "score": 21,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11rfsctfg_",
+   "score": 19,
+   "title": "Palworld",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/g/11rb9k_443",
+   "score": 18,
+   "title": "V Rising",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/02hjn4",
+   "score": 16,
+   "title": "Single-player video game",
+   "type": "Gameplay"
+  },
+  {
+   "mid": "/m/0643t",
+   "score": 12,
+   "title": "Personal computer",
+   "type": "Computer"
+  },
+  {
+   "mid": "/m/02lzy0",
+   "score": 11,
+   "title": "Massively multiplayer online game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0zm_2_r",
+   "score": 10,
+   "title": "Rust",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/02x9hs",
+   "score": 10,
+   "title": "Shooter game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/05l9r9",
+   "score": 9,
+   "title": "Cooperative video game",
+   "type": "Gameplay"
+  },
+  {
+   "mid": "/g/11fklqqs46",
+   "score": 9,
+   "title": "Satisfactory",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/03qcgj7",
+   "score": 8,
+   "title": "Tower defense",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07z4p",
+   "score": 8,
+   "title": "Video",
+   "type": "Format"
+  },
+  {
+   "mid": "/m/0c5g7",
+   "score": 8,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0gw_1n4",
+   "score": 8,
+   "title": "Project Zomboid",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/0sghnxp",
+   "score": 7,
+   "title": "DayZ",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/027lnzs",
+   "score": 6,
+   "title": "iPhone",
+   "type": "Smartphone"
+  },
+  {
+   "mid": "/m/01h6rj",
+   "score": 5,
+   "title": "Armed forces",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0wxtk35",
+   "score": 5,
+   "title": "7 Days to Die",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/0pd7",
+   "score": 5,
+   "title": "Army",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/013c9xk7",
+   "score": 5,
+   "title": "ARK: Survival Evolved",
+   "type": "Survival game"
+  }
+ ]
+}

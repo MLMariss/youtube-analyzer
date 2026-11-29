@@ -1,0 +1,221 @@
+{
+ "cat": 8,
+ "date": "2026-11-29",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "tank tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "fallout tactics brotherhood of steel",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "star wars zero company",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "fm27 tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "lancer tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "final fantasy tactics grimoire of the rift",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "onimusha tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "shadow tactics blades of the shogun",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "fallout brotherhood of steel",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "metal slug",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "metal slug tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "worms game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "league of legends",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "fallout 2",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "fm 27 tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "tales and tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "fallout 3",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "tiny epic tactics",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "ff7",
+   "rise": 250
+  },
+  {
+   "breakout": false,
+   "query": "tank tactics game",
+   "rise": 200
+  },
+  {
+   "breakout": false,
+   "query": "final fantasy the ivalice chronicles",
+   "rise": 90
+  },
+  {
+   "breakout": false,
+   "query": "ff tactics",
+   "rise": 50
+  }
+ ],
+ "seed": "tactics game",
+ "top": [
+  {
+   "query": "final fantasy",
+   "score": 100
+  },
+  {
+   "query": "final fantasy tactics",
+   "score": 100
+  },
+  {
+   "query": "ff tactics",
+   "score": 44
+  },
+  {
+   "query": "tactics ogre",
+   "score": 40
+  },
+  {
+   "query": "chess tactics",
+   "score": 29
+  },
+  {
+   "query": "final fantasy tactics the ivalice chronicles",
+   "score": 28
+  },
+  {
+   "query": "final fantasy the ivalice chronicles",
+   "score": 25
+  },
+  {
+   "query": "tank tactics",
+   "score": 24
+  },
+  {
+   "query": "final fantasy tactics ivalice chronicles",
+   "score": 23
+  },
+  {
+   "query": "final fantasy tactics advance",
+   "score": 21
+  },
+  {
+   "query": "pokemon tactics",
+   "score": 20
+  },
+  {
+   "query": "ivalice chronicles",
+   "score": 20
+  },
+  {
+   "query": "teamfight tactics",
+   "score": 15
+  },
+  {
+   "query": "final fantasy tactics switch",
+   "score": 15
+  },
+  {
+   "query": "tank tactics game",
+   "score": 15
+  },
+  {
+   "query": "adventure tactics",
+   "score": 12
+  },
+  {
+   "query": "fallout tactics brotherhood of steel",
+   "score": 11
+  },
+  {
+   "query": "turn based tactics games",
+   "score": 11
+  },
+  {
+   "query": "tactics reborn",
+   "score": 10
+  },
+  {
+   "query": "star wars zero company",
+   "score": 10
+  },
+  {
+   "query": "ff7",
+   "score": 9
+  },
+  {
+   "query": "gears tactics",
+   "score": 9
+  },
+  {
+   "query": "fm27 tactics",
+   "score": 8
+  },
+  {
+   "query": "lancer tactics",
+   "score": 7
+  },
+  {
+   "query": "final fantasy tactics grimoire of the rift",
+   "score": 6
+  }
+ ]
+}

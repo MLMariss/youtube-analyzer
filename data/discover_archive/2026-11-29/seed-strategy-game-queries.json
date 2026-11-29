@@ -1,0 +1,236 @@
+{
+ "cat": 8,
+ "date": "2026-11-29",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "trib game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mottle game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mottle",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "othello board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mottle board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "stratego board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "japanese strategy game nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "battle board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "trib meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mottle meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "stratego meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "othello meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "is othello a game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "battle board games",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "is mottle a game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "foremost",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "marriage",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "ephron novelist",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "ephron",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "is trib a board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "a votre",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "splendor board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "is go a board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "niche strategy board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "french food",
+   "rise": null
+  }
+ ],
+ "seed": "strategy game",
+ "top": [
+  {
+   "query": "strategy games",
+   "score": 100
+  },
+  {
+   "query": "board game strategy",
+   "score": 81
+  },
+  {
+   "query": "best strategy game",
+   "score": 59
+  },
+  {
+   "query": "strategy games board",
+   "score": 33
+  },
+  {
+   "query": "war strategy game",
+   "score": 32
+  },
+  {
+   "query": "board games",
+   "score": 32
+  },
+  {
+   "query": "games of strategy",
+   "score": 26
+  },
+  {
+   "query": "battle game",
+   "score": 24
+  },
+  {
+   "query": "battle",
+   "score": 23
+  },
+  {
+   "query": "best strategy games",
+   "score": 22
+  },
+  {
+   "query": "strategy game online",
+   "score": 15
+  },
+  {
+   "query": "go strategy game",
+   "score": 15
+  },
+  {
+   "query": "trib game",
+   "score": 15
+  },
+  {
+   "query": "go game",
+   "score": 14
+  },
+  {
+   "query": "trib",
+   "score": 13
+  },
+  {
+   "query": "mottle game",
+   "score": 12
+  },
+  {
+   "query": "othello strategy game",
+   "score": 12
+  },
+  {
+   "query": "othello",
+   "score": 12
+  },
+  {
+   "query": "othello game",
+   "score": 12
+  },
+  {
+   "query": "mottle",
+   "score": 12
+  },
+  {
+   "query": "stratego game",
+   "score": 11
+  },
+  {
+   "query": "japanese strategy game",
+   "score": 11
+  },
+  {
+   "query": "stratego",
+   "score": 11
+  },
+  {
+   "query": "turn based strategy game",
+   "score": 10
+  },
+  {
+   "query": "strategy video game",
+   "score": 10
+  }
+ ]
+}

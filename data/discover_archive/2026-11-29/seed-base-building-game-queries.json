@@ -1,0 +1,40 @@
+{
+ "cat": 8,
+ "date": "2026-11-29",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": false,
+   "query": "survival base building games",
+   "rise": 110
+  }
+ ],
+ "seed": "base building game",
+ "top": [
+  {
+   "query": "base building games",
+   "score": 100
+  },
+  {
+   "query": "best base building games",
+   "score": 40
+  },
+  {
+   "query": "survival base building games",
+   "score": 34
+  },
+  {
+   "query": "zombie base building games",
+   "score": 8
+  },
+  {
+   "query": "enshrouded",
+   "score": 6
+  },
+  {
+   "query": "valheim",
+   "score": 4
+  }
+ ]
+}

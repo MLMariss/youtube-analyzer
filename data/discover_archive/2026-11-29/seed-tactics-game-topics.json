@@ -1,0 +1,294 @@
+{
+ "cat": 8,
+ "date": "2026-11-29",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/07cmd",
+   "rise": null,
+   "title": "Tank",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02mz1d",
+   "rise": null,
+   "title": "Review",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11ry6zt8bx",
+   "rise": null,
+   "title": "Triangle Strategy",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03402q",
+   "rise": null,
+   "title": "Chess tactic",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02cvrk",
+   "rise": null,
+   "title": "Football Manager",
+   "type": "Series"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/070c4",
+   "rise": null,
+   "title": "Super Nintendo Entertainment System",
+   "type": "Video game console"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11q2pxxvbr",
+   "rise": null,
+   "title": "Metal Slug Tactics",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03jj52",
+   "rise": null,
+   "title": "Tabletop game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0gk6n",
+   "rise": null,
+   "title": "Military tactics",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c65ft",
+   "rise": null,
+   "title": "Fallout",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05df2z",
+   "rise": null,
+   "title": "Tactics Ogre: The Knight of Lodis",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04lhyjr",
+   "rise": null,
+   "title": "Disgaea",
+   "type": "Video game series"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c5g7",
+   "rise": null,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02x9hs",
+   "rise": null,
+   "title": "Shooter game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11fqd8q40l",
+   "rise": 650,
+   "title": "Turn",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0k80c",
+   "rise": 150,
+   "title": "Real-time strategy game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/01s370",
+   "rise": 60,
+   "title": "Fire Emblem",
+   "type": "Video game series"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/06c9r",
+   "rise": 40,
+   "title": "Role-playing game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03877",
+   "rise": 40,
+   "title": "Game Boy Advance",
+   "type": "Video game console"
+  }
+ ],
+ "seed": "tactics game",
+ "top": [
+  {
+   "mid": "/m/01mw1",
+   "score": 100,
+   "title": "Video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07rxr",
+   "score": 87,
+   "title": "Tactic",
+   "type": "Method"
+  },
+  {
+   "mid": "/m/02ywx",
+   "score": 65,
+   "title": "Final Fantasy",
+   "type": "Series"
+  },
+  {
+   "mid": "/m/0dvp7",
+   "score": 47,
+   "title": "Final Fantasy Tactics",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 16,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/029k91",
+   "score": 14,
+   "title": "Tactics Ogre",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/012dv9_z",
+   "score": 14,
+   "title": "Final Fantasy Tactics",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 13,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02p7pxx",
+   "score": 12,
+   "title": "Turn-based tactics",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03877",
+   "score": 11,
+   "title": "Game Boy Advance",
+   "type": "Video game console"
+  },
+  {
+   "mid": "/g/11h7z7j2x0",
+   "score": 10,
+   "title": "Teamfight Tactics",
+   "type": "Online game"
+  },
+  {
+   "mid": "/m/0x27b",
+   "score": 10,
+   "title": "Turn-based strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/027mpg",
+   "score": 10,
+   "title": "Final Fantasy Tactics Advance",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11fqd8q40l",
+   "score": 9,
+   "title": "Turn",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0k80c",
+   "score": 8,
+   "title": "Real-time strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/06c9r",
+   "score": 8,
+   "title": "Role-playing game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07cmd",
+   "score": 8,
+   "title": "Tank",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01s370",
+   "score": 7,
+   "title": "Fire Emblem",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/0f1tg",
+   "score": 6,
+   "title": "Strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/028jm0",
+   "score": 6,
+   "title": "Nintendo DS",
+   "type": "Video game console"
+  },
+  {
+   "mid": "/m/02mz1d",
+   "score": 5,
+   "title": "Review",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11ry6zt8bx",
+   "score": 5,
+   "title": "Triangle Strategy",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/03402q",
+   "score": 4,
+   "title": "Chess tactic",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02cvrk",
+   "score": 4,
+   "title": "Football Manager",
+   "type": "Series"
+  },
+  {
+   "mid": "/m/070c4",
+   "score": 4,
+   "title": "Super Nintendo Entertainment System",
+   "type": "Video game console"
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "cat": 8,
+ "date": "2026-11-29",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/075ly",
+   "rise": null,
+   "title": "Stratego",
+   "type": "Game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03hp77s",
+   "rise": null,
+   "title": "Mottle",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11c3wt7tl8",
+   "rise": null,
+   "title": "Trib Total Media",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11l249l6hs",
+   "rise": null,
+   "title": "The New York Times Connections",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02z3r",
+   "rise": null,
+   "title": "French cuisine",
+   "type": "Cuisine"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01ld0s",
+   "rise": null,
+   "title": "Catchphrase",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01gzm2",
+   "rise": null,
+   "title": "Nora Ephron",
+   "type": "American writer and playwright"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02xhgwq",
+   "rise": null,
+   "title": "Novelist",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03trr",
+   "rise": null,
+   "title": "Isotope",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01fsfy",
+   "rise": null,
+   "title": "The Three Musketeers",
+   "type": "Novel by Alexandre Dumas"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01l56l",
+   "rise": null,
+   "title": "Landform",
+   "type": "Landform"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11b7cg7tb0",
+   "rise": null,
+   "title": "Foremost",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01ws2q",
+   "rise": null,
+   "title": "Smokey Bear",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01vbvv",
+   "rise": null,
+   "title": "Gendarmerie",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11x257sl5z",
+   "rise": null,
+   "title": "Stratego - Game",
+   "type": "Board game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0djd3",
+   "rise": null,
+   "title": "Albuquerque",
+   "type": "City in New Mexico"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06vwp4",
+   "rise": null,
+   "title": "Son of Frankenstein",
+   "type": "1939 film"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04y7b",
+   "rise": null,
+   "title": "Mechanics",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01lwmh",
+   "rise": null,
+   "title": "Sacagawea",
+   "type": "Explorer"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/050jzx",
+   "rise": null,
+   "title": "Ticket to Ride",
+   "type": "Board game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11vy_bdskj",
+   "rise": null,
+   "title": "The New York Times Strands",
+   "type": "Online game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0k7r2",
+   "rise": null,
+   "title": "British Cuisine",
+   "type": "Cuisine"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0bvtd",
+   "rise": null,
+   "title": "Diplomacy",
+   "type": "Game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05py0",
+   "rise": null,
+   "title": "Octopus",
+   "type": "Animal"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03_9r",
+   "rise": 550,
+   "title": "Japanese",
+   "type": "Spoken language"
+  }
+ ],
+ "seed": "strategy game",
+ "top": [
+  {
+   "mid": "/m/07b7r",
+   "score": 100,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0f1tg",
+   "score": 48,
+   "title": "Strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 22,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/03hf_rm",
+   "score": 16,
+   "title": "Strategy video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/082cb",
+   "score": 6,
+   "title": "War",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0k80c",
+   "score": 5,
+   "title": "Real-time strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0x27b",
+   "score": 4,
+   "title": "Turn-based strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02p7pxx",
+   "score": 3,
+   "title": "Turn-based tactics",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/075ly",
+   "score": 3,
+   "title": "Stratego",
+   "type": "Game"
+  },
+  {
+   "mid": "/m/05s94c",
+   "score": 3,
+   "title": "Middle-earth Strategy Battle Game",
+   "type": "Game"
+  },
+  {
+   "mid": "/m/03_3d",
+   "score": 3,
+   "title": "Japan",
+   "type": "Country in East Asia"
+  },
+  {
+   "mid": "/m/03_9r",
+   "score": 3,
+   "title": "Japanese",
+   "type": "Spoken language"
+  },
+  {
+   "mid": "/m/0434zw",
+   "score": 3,
+   "title": "Strategy guide",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03hp77s",
+   "score": 3,
+   "title": "Mottle",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02qkswy",
+   "score": 2,
+   "title": "Grand strategy wargame",
+   "type": "Game genre"
+  },
+  {
+   "mid": "/m/04tr8s",
+   "score": 2,
+   "title": "PC game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11c3wt7tl8",
+   "score": 2,
+   "title": "Trib Total Media",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11l249l6hs",
+   "score": 1,
+   "title": "The New York Times Connections",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/02z3r",
+   "score": 1,
+   "title": "French cuisine",
+   "type": "Cuisine"
+  },
+  {
+   "mid": "/m/01ld0s",
+   "score": 1,
+   "title": "Catchphrase",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01gzm2",
+   "score": 1,
+   "title": "Nora Ephron",
+   "type": "American writer and playwright"
+  },
+  {
+   "mid": "/m/02xhgwq",
+   "score": 1,
+   "title": "Novelist",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03trr",
+   "score": 1,
+   "title": "Isotope",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01fsfy",
+   "score": 0,
+   "title": "The Three Musketeers",
+   "type": "Novel by Alexandre Dumas"
+  },
+  {
+   "mid": "/m/01l56l",
+   "score": 0,
+   "title": "Landform",
+   "type": "Landform"
+  }
+ ]
+}
