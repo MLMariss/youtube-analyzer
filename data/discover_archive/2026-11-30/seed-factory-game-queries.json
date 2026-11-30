@@ -1,0 +1,236 @@
+{
+ "cat": 8,
+ "date": "2026-11-30",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "encrypted",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "factory of games encrypted",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "the cabin factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "encrypted card game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "factory of games uk",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "game factory spiele",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "toy factory horror game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "tcg factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "harvestella",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "encrypted card game uk",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "ore factory squad",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "purble place",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "cake factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "rune factory 6",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "gap factory",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "mtc factory outlet",
+   "rise": 550
+  },
+  {
+   "breakout": false,
+   "query": "poppy playtime",
+   "rise": 500
+  },
+  {
+   "breakout": false,
+   "query": "encrypted game",
+   "rise": 350
+  },
+  {
+   "breakout": false,
+   "query": "escape game paris",
+   "rise": 250
+  },
+  {
+   "breakout": false,
+   "query": "charlie and the chocolate factory",
+   "rise": 200
+  },
+  {
+   "breakout": false,
+   "query": "factory of games",
+   "rise": 80
+  },
+  {
+   "breakout": false,
+   "query": "harvest moon",
+   "rise": 70
+  },
+  {
+   "breakout": false,
+   "query": "rune factory games",
+   "rise": 60
+  },
+  {
+   "breakout": false,
+   "query": "harvest moon game",
+   "rise": 50
+  },
+  {
+   "breakout": false,
+   "query": "card factory",
+   "rise": 50
+  }
+ ],
+ "seed": "factory game",
+ "top": [
+  {
+   "query": "the game factory",
+   "score": 100
+  },
+  {
+   "query": "rune factory",
+   "score": 53
+  },
+  {
+   "query": "factory of games",
+   "score": 32
+  },
+  {
+   "query": "card factory",
+   "score": 20
+  },
+  {
+   "query": "escape game",
+   "score": 16
+  },
+  {
+   "query": "encrypted",
+   "score": 15
+  },
+  {
+   "query": "best factory games",
+   "score": 15
+  },
+  {
+   "query": "best rune factory game",
+   "score": 14
+  },
+  {
+   "query": "rune factory 4",
+   "score": 13
+  },
+  {
+   "query": "encrypted game",
+   "score": 13
+  },
+  {
+   "query": "rune factory games",
+   "score": 13
+  },
+  {
+   "query": "chocolate factory game",
+   "score": 13
+  },
+  {
+   "query": "harvest moon game",
+   "score": 13
+  },
+  {
+   "query": "word factory game",
+   "score": 12
+  },
+  {
+   "query": "mtc factory outlet",
+   "score": 12
+  },
+  {
+   "query": "escape game paris",
+   "score": 12
+  },
+  {
+   "query": "poppy playtime",
+   "score": 12
+  },
+  {
+   "query": "factory of games encrypted",
+   "score": 11
+  },
+  {
+   "query": "harvest moon",
+   "score": 11
+  },
+  {
+   "query": "word factory",
+   "score": 10
+  },
+  {
+   "query": "charlie and the chocolate factory",
+   "score": 10
+  },
+  {
+   "query": "cheesecake factory",
+   "score": 9
+  },
+  {
+   "query": "the cabin factory",
+   "score": 7
+  },
+  {
+   "query": "encrypted card game",
+   "score": 7
+  },
+  {
+   "query": "factory of games uk",
+   "score": 6
+  }
+ ]
+}

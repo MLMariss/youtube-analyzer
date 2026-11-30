@@ -1,0 +1,173 @@
+{
+ "cat": 8,
+ "date": "2026-11-30",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "timberborn",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best seo tool",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "playstation account management",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "how to game share on ps5",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best hiking boots",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best coffee maker",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "frostpunk",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best travel backpack",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "rimworld",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best pizza recipe",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "playstation device management",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "two point museum",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best budget phone",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "playstation family management",
+   "rise": 60
+  }
+ ],
+ "seed": "management game",
+ "top": [
+  {
+   "query": "management games",
+   "score": 100
+  },
+  {
+   "query": "online game",
+   "score": 38
+  },
+  {
+   "query": "best management games",
+   "score": 33
+  },
+  {
+   "query": "time management game",
+   "score": 29
+  },
+  {
+   "query": "resource management games",
+   "score": 10
+  },
+  {
+   "query": "timberborn",
+   "score": 9
+  },
+  {
+   "query": "best seo tool",
+   "score": 8
+  },
+  {
+   "query": "time management games",
+   "score": 5
+  },
+  {
+   "query": "management simulation games",
+   "score": 4
+  },
+  {
+   "query": "playstation family management",
+   "score": 4
+  },
+  {
+   "query": "waste management",
+   "score": 4
+  },
+  {
+   "query": "playstation account management",
+   "score": 2
+  },
+  {
+   "query": "amazon",
+   "score": 2
+  },
+  {
+   "query": "how to game share on ps5",
+   "score": 1
+  },
+  {
+   "query": "best hiking boots",
+   "score": 1
+  },
+  {
+   "query": "best coffee maker",
+   "score": 1
+  },
+  {
+   "query": "frostpunk",
+   "score": 1
+  },
+  {
+   "query": "best travel backpack",
+   "score": 1
+  },
+  {
+   "query": "rimworld",
+   "score": 1
+  },
+  {
+   "query": "best pizza recipe",
+   "score": 1
+  },
+  {
+   "query": "playstation device management",
+   "score": 1
+  },
+  {
+   "query": "two point museum",
+   "score": 1
+  },
+  {
+   "query": "best budget phone",
+   "score": 1
+  }
+ ]
+}

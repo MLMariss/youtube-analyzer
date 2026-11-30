@@ -1,0 +1,191 @@
+{
+ "cat": 8,
+ "date": "2026-11-30",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/02mk9",
+   "rise": null,
+   "title": "Engine",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0gw5h",
+   "rise": null,
+   "title": "Evaluation",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11lq52qv9z",
+   "rise": null,
+   "title": "Dyson Sphere Program",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01hyh_",
+   "rise": null,
+   "title": "Machine learning",
+   "type": "Field of study"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/055yr",
+   "rise": null,
+   "title": "macOS",
+   "type": "Operating system"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05z1_",
+   "rise": null,
+   "title": "Python",
+   "type": "Programming language"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/09j9h",
+   "rise": null,
+   "title": "Engineer",
+   "type": "Degree"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02gjj1",
+   "rise": null,
+   "title": "Browser game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0b_rs",
+   "rise": null,
+   "title": "Swimming pool",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c9lk",
+   "rise": null,
+   "title": "User interface",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11c3p60_jp",
+   "rise": null,
+   "title": "itch.io",
+   "type": "Website"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/014dgf",
+   "rise": 70,
+   "title": "Sales",
+   "type": "Topic"
+  }
+ ],
+ "seed": "automation game",
+ "top": [
+  {
+   "mid": "/m/017cmr",
+   "score": 100,
+   "title": "Automation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0kynfl1",
+   "score": 76,
+   "title": "Automation",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/0k4j",
+   "score": 30,
+   "title": "Car",
+   "type": "Mode of transport"
+  },
+  {
+   "mid": "/m/02mk9",
+   "score": 15,
+   "title": "Engine",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0gw5h",
+   "score": 11,
+   "title": "Evaluation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/085n4",
+   "score": 9,
+   "title": "Website",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/014dgf",
+   "score": 8,
+   "title": "Sales",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11lq52qv9z",
+   "score": 8,
+   "title": "Dyson Sphere Program",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/01hyh_",
+   "score": 7,
+   "title": "Machine learning",
+   "type": "Field of study"
+  },
+  {
+   "mid": "/m/055yr",
+   "score": 6,
+   "title": "macOS",
+   "type": "Operating system"
+  },
+  {
+   "mid": "/m/05z1_",
+   "score": 5,
+   "title": "Python",
+   "type": "Programming language"
+  },
+  {
+   "mid": "/m/09j9h",
+   "score": 5,
+   "title": "Engineer",
+   "type": "Degree"
+  },
+  {
+   "mid": "/m/02gjj1",
+   "score": 5,
+   "title": "Browser game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0b_rs",
+   "score": 5,
+   "title": "Swimming pool",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0c9lk",
+   "score": 4,
+   "title": "User interface",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11c3p60_jp",
+   "score": 4,
+   "title": "itch.io",
+   "type": "Website"
+  }
+ ]
+}

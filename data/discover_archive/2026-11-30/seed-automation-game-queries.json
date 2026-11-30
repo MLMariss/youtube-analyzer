@@ -1,0 +1,95 @@
+{
+ "cat": 8,
+ "date": "2026-11-30",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "best laptops",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best office chair",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "factorio",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best seo tool",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "g2a",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "engine simulator",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "best automation games",
+   "rise": 170
+  },
+  {
+   "breakout": false,
+   "query": "automation the car company tycoon game",
+   "rise": 50
+  }
+ ],
+ "seed": "automation game",
+ "top": [
+  {
+   "query": "automation the car company tycoon game",
+   "score": 100
+  },
+  {
+   "query": "the car company tycoon game",
+   "score": 84
+  },
+  {
+   "query": "automation the car company tycoon",
+   "score": 81
+  },
+  {
+   "query": "automation games",
+   "score": 33
+  },
+  {
+   "query": "best automation games",
+   "score": 17
+  },
+  {
+   "query": "best laptops",
+   "score": 10
+  },
+  {
+   "query": "best office chair",
+   "score": 2
+  },
+  {
+   "query": "factorio",
+   "score": 2
+  },
+  {
+   "query": "best seo tool",
+   "score": 1
+  },
+  {
+   "query": "g2a",
+   "score": 1
+  },
+  {
+   "query": "engine simulator",
+   "score": 1
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "cat": 8,
+ "date": "2026-11-30",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/03qcgj7",
+   "rise": null,
+   "title": "Tower defense",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02spk",
+   "rise": null,
+   "title": "Encryption",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11bwcmss3p",
+   "rise": null,
+   "title": "Discounts and allowances",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11mk9fs_jh",
+   "rise": null,
+   "title": "The Game Factory",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11btw_qsd_",
+   "rise": null,
+   "title": "Harvest Moon",
+   "type": "2014 video game series"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11h0mbh6m",
+   "rise": null,
+   "title": "J.Crew",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11bc6qfz3f",
+   "rise": null,
+   "title": "Card Factory",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06pz1w",
+   "rise": null,
+   "title": "J.Crew",
+   "type": "Specialty retail company"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0f0w2",
+   "rise": null,
+   "title": "GameCube",
+   "type": "Video game console"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06fgw",
+   "rise": null,
+   "title": "Robot",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11qgyx841h",
+   "rise": null,
+   "title": "Poppy Playtime",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11nk94sghh",
+   "rise": null,
+   "title": "Encrypted: UK Edition",
+   "type": "Party game"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11y0558vqd",
+   "rise": 500,
+   "title": "Factory Of Games",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11byd3r832",
+   "rise": 350,
+   "title": "GameStop",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/010xcr87",
+   "rise": 100,
+   "title": "Incremental game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11fklqqs46",
+   "rise": 80,
+   "title": "Satisfactory",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/026d4ft",
+   "rise": 60,
+   "title": "Factory reset",
+   "type": "Topic"
+  }
+ ],
+ "seed": "factory game",
+ "top": [
+  {
+   "mid": "/m/06ztw50",
+   "score": 100,
+   "title": "Rune Factory",
+   "type": "Game series"
+  },
+  {
+   "mid": "/m/0168g6",
+   "score": 77,
+   "title": "Factory",
+   "type": "Building use"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 38,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/026d4ft",
+   "score": 30,
+   "title": "Factory reset",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03qcgj7",
+   "score": 24,
+   "title": "Tower defense",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11y0558vqd",
+   "score": 24,
+   "title": "Factory Of Games",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0gx_l9y",
+   "score": 19,
+   "title": "Rune Factory 4",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11fklqqs46",
+   "score": 18,
+   "title": "Satisfactory",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/04n2g7",
+   "score": 18,
+   "title": "The Cheesecake Factory",
+   "type": "Restaurant chain"
+  },
+  {
+   "mid": "/m/02rfnb",
+   "score": 17,
+   "title": "Story of Seasons",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/010xcr87",
+   "score": 16,
+   "title": "Incremental game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11lnh36q5w",
+   "score": 16,
+   "title": "Rune Factory: Guardians of Azuma",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11byd3r832",
+   "score": 15,
+   "title": "GameStop",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11rst89hs",
+   "score": 15,
+   "title": "The Cheesecake Factory",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02spk",
+   "score": 12,
+   "title": "Encryption",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11bwcmss3p",
+   "score": 11,
+   "title": "Discounts and allowances",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11mk9fs_jh",
+   "score": 11,
+   "title": "The Game Factory",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11btw_qsd_",
+   "score": 10,
+   "title": "Harvest Moon",
+   "type": "2014 video game series"
+  },
+  {
+   "mid": "/g/11h0mbh6m",
+   "score": 10,
+   "title": "J.Crew",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11bc6qfz3f",
+   "score": 8,
+   "title": "Card Factory",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/06pz1w",
+   "score": 8,
+   "title": "J.Crew",
+   "type": "Specialty retail company"
+  },
+  {
+   "mid": "/m/0f0w2",
+   "score": 8,
+   "title": "GameCube",
+   "type": "Video game console"
+  },
+  {
+   "mid": "/m/06fgw",
+   "score": 7,
+   "title": "Robot",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11qgyx841h",
+   "score": 6,
+   "title": "Poppy Playtime",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11nk94sghh",
+   "score": 5,
+   "title": "Encrypted: UK Edition",
+   "type": "Party game"
+  }
+ ]
+}

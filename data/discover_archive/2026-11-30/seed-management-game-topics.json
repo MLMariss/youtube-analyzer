@@ -1,0 +1,322 @@
+{
+ "cat": 8,
+ "date": "2026-11-30",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/02x9hs",
+   "rise": null,
+   "title": "Shooter game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0403l3g",
+   "rise": null,
+   "title": "Role-playing video game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/083p06",
+   "rise": null,
+   "title": "Wealth management",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/020fb2",
+   "rise": null,
+   "title": "Cafe",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03cwn7k",
+   "rise": null,
+   "title": "Construction and management simulation",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07hs4p",
+   "rise": null,
+   "title": "Course",
+   "type": "Education"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0k80c",
+   "rise": null,
+   "title": "Real-time strategy game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0g65_",
+   "rise": null,
+   "title": "Adventure game",
+   "type": "Game genre"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06k1r",
+   "rise": null,
+   "title": "Real Estate",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/033th",
+   "rise": null,
+   "title": "First-person shooter",
+   "type": "Game genre"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02gjj1",
+   "rise": null,
+   "title": "Browser game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/038_hy",
+   "rise": null,
+   "title": "City-building game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c1jl_",
+   "rise": null,
+   "title": "PlayStation Network",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07yr3",
+   "rise": null,
+   "title": "Fighting game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02jjt",
+   "rise": null,
+   "title": "Entertainment",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03cfcnf",
+   "rise": null,
+   "title": "Cable management",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03hf_rm",
+   "rise": null,
+   "title": "Strategy video game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0191_7",
+   "rise": 300,
+   "title": "Retail",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/06l9b",
+   "rise": 250,
+   "title": "Role-playing",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/055yr",
+   "rise": 200,
+   "title": "macOS",
+   "type": "Operating system"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/04951x",
+   "rise": 190,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/050k8",
+   "rise": 50,
+   "title": "Mobile phone",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0kt51",
+   "rise": 40,
+   "title": "Health",
+   "type": "Topic"
+  }
+ ],
+ "seed": "management game",
+ "top": [
+  {
+   "mid": "/m/04_tv",
+   "score": 100,
+   "title": "Management",
+   "type": "Field of study"
+  },
+  {
+   "mid": "/m/085n4",
+   "score": 25,
+   "title": "Website",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/120zjhcx",
+   "score": 9,
+   "title": "Simulation video game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/05h2ppk",
+   "score": 8,
+   "title": "Business game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/050k8",
+   "score": 6,
+   "title": "Mobile phone",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01mf0",
+   "score": 6,
+   "title": "Software",
+   "type": "Software type"
+  },
+  {
+   "mid": "/m/0bwzm",
+   "score": 6,
+   "title": "Simulation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/055yr",
+   "score": 6,
+   "title": "macOS",
+   "type": "Operating system"
+  },
+  {
+   "mid": "/m/02q9lq2",
+   "score": 6,
+   "title": "Resource",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 5,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/06l9b",
+   "score": 5,
+   "title": "Role-playing",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07n4p",
+   "score": 5,
+   "title": "Time management",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 5,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03pty",
+   "score": 5,
+   "title": "Hotel",
+   "type": "Accommodation type"
+  },
+  {
+   "mid": "/m/04951x",
+   "score": 4,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04115t2",
+   "score": 4,
+   "title": "Job",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0191_7",
+   "score": 4,
+   "title": "Retail",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02x9hs",
+   "score": 4,
+   "title": "Shooter game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0kt51",
+   "score": 4,
+   "title": "Health",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0403l3g",
+   "score": 2,
+   "title": "Role-playing video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/083p06",
+   "score": 2,
+   "title": "Wealth management",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/020fb2",
+   "score": 2,
+   "title": "Cafe",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03cwn7k",
+   "score": 2,
+   "title": "Construction and management simulation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07hs4p",
+   "score": 2,
+   "title": "Course",
+   "type": "Education"
+  },
+  {
+   "mid": "/m/0k80c",
+   "score": 1,
+   "title": "Real-time strategy game",
+   "type": "Topic"
+  }
+ ]
+}
