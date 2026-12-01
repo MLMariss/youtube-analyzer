@@ -1,0 +1,40 @@
+{
+ "picked": {
+  "mid": "/g/11nfzhkhq4",
+  "title": "Hotel Architect",
+  "type": "Video game"
+ },
+ "suggestions": [
+  {
+   "mid": "",
+   "title": "Hotel Architect",
+   "type": "Search term"
+  },
+  {
+   "mid": "/g/11nfzhkhq4",
+   "title": "Hotel Architect",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11wq2zmtqn",
+   "title": "Asylum Hotel",
+   "type": "Book by Juliet Blackwell"
+  },
+  {
+   "mid": "/m/06shl55",
+   "title": "Wild Wives",
+   "type": "Book by Charles Willeford"
+  },
+  {
+   "mid": "/g/12bnhkhsm",
+   "title": "Inside the Dream Palace: The Life and Times of New York's Legendary Chelsea Hotel",
+   "type": "Book by Sherill Tippins"
+  },
+  {
+   "mid": "/g/11fl7hggpb",
+   "title": "Where Architects Sleep: The Most Stylish Hotels in the World",
+   "type": "Book by Sarah Miller"
+  }
+ ],
+ "term": "Hotel Architect"
+}
