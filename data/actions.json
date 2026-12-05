@@ -16,6 +16,34 @@
    "notes": null,
    "posted": [],
    "results": {
+    "14": {
+     "after": [
+      "2026-11-20",
+      "2026-12-03"
+     ],
+     "before": [
+      "2026-11-05",
+      "2026-11-18"
+     ],
+     "change": 14.1,
+     "ctr": [
+      5.05,
+      5.76
+     ],
+     "impressions": [
+      2318,
+      1858
+     ],
+     "metric": "ctr",
+     "search_views": null,
+     "tide": null,
+     "verdict": "unclear",
+     "views": [
+      354,
+      374
+     ],
+     "z": 0.9
+    },
     "7": {
      "after": [
       "2026-11-20",
@@ -61,6 +89,34 @@
    ],
    "notes": null,
    "results": {
+    "14": {
+     "after": [
+      "2026-11-19",
+      "2026-12-02"
+     ],
+     "before": [
+      "2026-11-04",
+      "2026-11-17"
+     ],
+     "change": -28.4,
+     "ctr": [
+      10.58,
+      7.58
+     ],
+     "impressions": [
+      274,
+      528
+     ],
+     "metric": "ctr",
+     "search_views": null,
+     "tide": null,
+     "verdict": "unclear",
+     "views": [
+      78,
+      132
+     ],
+     "z": -1.4
+    },
     "7": {
      "after": [
       "2026-11-19",
