@@ -360,6 +360,11 @@
         "create_time": "2026-12-11T10:14:00.998331Z",
         "report_id": "17920483064",
         "row_count": 0
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:33:04.914Z",
+        "report_id": "20914263592",
+        "row_count": 0
       }
     },
     "channel_basic_a3": {
@@ -1404,14 +1409,19 @@
         "row_count": 434
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T01:45:03.581808Z",
-        "report_id": "20904195222",
-        "row_count": 452
+        "create_time": "2026-12-12T11:35:20.261749Z",
+        "report_id": "17927559420",
+        "row_count": 449
       },
       "2026-12-09": {
         "create_time": "2026-12-11T08:55:25.789595Z",
         "report_id": "20910468160",
         "row_count": 463
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T05:36:13.013636Z",
+        "report_id": "20915700022",
+        "row_count": 418
       }
     },
     "channel_cards_a1": {
@@ -2269,6 +2279,11 @@
         "create_time": "2026-12-11T08:16:43.026774Z",
         "report_id": "20910014155",
         "row_count": 0
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:17:18.075051Z",
+        "report_id": "20914069532",
+        "row_count": 2
       }
     },
     "channel_combined_a3": {
@@ -3118,14 +3133,19 @@
         "row_count": 599
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T02:25:07.025159Z",
-        "report_id": "20905308890",
-        "row_count": 594
+        "create_time": "2026-12-12T11:14:47.714961Z",
+        "report_id": "20917565248",
+        "row_count": 590
       },
       "2026-12-09": {
         "create_time": "2026-12-11T08:45:20.370196Z",
         "report_id": "17918468718",
         "row_count": 630
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:20:43.453486Z",
+        "report_id": "17923044516",
+        "row_count": 565
       }
     },
     "channel_demographics_a1": {
@@ -3975,14 +3995,19 @@
         "row_count": 84
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T02:47:34.374834Z",
-        "report_id": "20905810692",
+        "create_time": "2026-12-12T11:32:51.690035Z",
+        "report_id": "17927528503",
         "row_count": 68
       },
       "2026-12-09": {
         "create_time": "2026-12-11T09:05:50.298865Z",
         "report_id": "17918883749",
         "row_count": 114
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T04:23:52.450036Z",
+        "report_id": "17924414232",
+        "row_count": 104
       }
     },
     "channel_device_os_a3": {
@@ -4832,14 +4857,19 @@
         "row_count": 526
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T02:58:26.608380Z",
-        "report_id": "20905879274",
-        "row_count": 520
+        "create_time": "2026-12-12T11:14:44.505122Z",
+        "report_id": "20917565176",
+        "row_count": 517
       },
       "2026-12-09": {
         "create_time": "2026-12-11T08:29:38.250856Z",
         "report_id": "17918237074",
         "row_count": 542
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:35:28.966900Z",
+        "report_id": "20914272125",
+        "row_count": 491
       }
     },
     "channel_end_screens_a1": {
@@ -5194,14 +5224,19 @@
         "row_count": 54
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T01:53:43.383894Z",
-        "report_id": "20904571978",
-        "row_count": 66
+        "create_time": "2026-12-12T11:03:47.661541Z",
+        "report_id": "17927404061",
+        "row_count": 60
       },
       "2026-12-09": {
         "create_time": "2026-12-11T09:45:02.349836Z",
         "report_id": "17919807254",
         "row_count": 33
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T04:24:47.749592Z",
+        "report_id": "17924472700",
+        "row_count": 51
       }
     },
     "channel_playback_location_a3": {
@@ -6051,14 +6086,19 @@
         "row_count": 473
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T00:46:21.734231Z",
-        "report_id": "17913983506",
-        "row_count": 497
+        "create_time": "2026-12-12T11:36:06.463613Z",
+        "report_id": "17927548506",
+        "row_count": 493
       },
       "2026-12-09": {
         "create_time": "2026-12-11T10:17:05.758148Z",
         "report_id": "17920583458",
         "row_count": 500
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:52:26.262416Z",
+        "report_id": "20914570733",
+        "row_count": 445
       }
     },
     "channel_province_a3": {
@@ -6908,14 +6948,19 @@
         "row_count": 142
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T02:53:44.729003Z",
-        "report_id": "20905782421",
-        "row_count": 131
+        "create_time": "2026-12-12T10:49:27.173657Z",
+        "report_id": "20917425200",
+        "row_count": 130
       },
       "2026-12-09": {
         "create_time": "2026-12-11T08:29:48.353037Z",
         "report_id": "20910149124",
         "row_count": 151
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:37:28.178025Z",
+        "report_id": "17923359501",
+        "row_count": 140
       }
     },
     "channel_reach_basic_a1": {
@@ -7765,14 +7810,19 @@
         "row_count": 212
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T02:08:41.848389Z",
-        "report_id": "20905052691",
+        "create_time": "2026-12-12T11:38:32.515280Z",
+        "report_id": "20917742796",
         "row_count": 345
       },
       "2026-12-09": {
         "create_time": "2026-12-11T09:50:49.842468Z",
         "report_id": "17919962404",
         "row_count": 238
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:37:07.037943Z",
+        "report_id": "20914311596",
+        "row_count": 342
       }
     },
     "channel_reach_combined_a1": {
@@ -8622,14 +8672,19 @@
         "row_count": 1228
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T00:59:46.218014Z",
-        "report_id": "17914393436",
-        "row_count": 1549
+        "create_time": "2026-12-12T10:46:14.336605Z",
+        "report_id": "20917432935",
+        "row_count": 1554
       },
       "2026-12-09": {
         "create_time": "2026-12-11T09:00:30.822788Z",
         "report_id": "17918845166",
         "row_count": 1425
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:41:24.879513Z",
+        "report_id": "20914354081",
+        "row_count": 1529
       }
     },
     "channel_sharing_service_a1": {
@@ -8991,6 +9046,11 @@
       "2026-12-09": {
         "create_time": "2026-12-11T09:36:10.419427Z",
         "report_id": "17919540103",
+        "row_count": 0
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T03:24:03.855302Z",
+        "report_id": "20914138914",
         "row_count": 0
       }
     },
@@ -9841,14 +9901,19 @@
         "row_count": 508
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T02:00:20.260560Z",
-        "report_id": "17915359175",
-        "row_count": 515
+        "create_time": "2026-12-12T10:41:19.168804Z",
+        "report_id": "17927289180",
+        "row_count": 514
       },
       "2026-12-09": {
         "create_time": "2026-12-11T09:21:23.064413Z",
         "report_id": "17919355753",
         "row_count": 528
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T04:04:46.459921Z",
+        "report_id": "20914702341",
+        "row_count": 469
       }
     },
     "channel_traffic_source_a3": {
@@ -10698,14 +10763,19 @@
         "row_count": 529
       },
       "2026-12-08": {
-        "create_time": "2026-12-10T00:56:37.343221Z",
-        "report_id": "17914204278",
-        "row_count": 536
+        "create_time": "2026-12-12T11:33:51.863158Z",
+        "report_id": "20917699879",
+        "row_count": 533
       },
       "2026-12-09": {
         "create_time": "2026-12-11T09:01:30.447453Z",
         "report_id": "17918835171",
         "row_count": 567
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T05:00:20.740620Z",
+        "report_id": "20915441587",
+        "row_count": 513
       }
     },
     "playlist_basic_a2": {
@@ -11563,6 +11633,11 @@
         "create_time": "2026-12-11T08:45:13.782350Z",
         "report_id": "17918460058",
         "row_count": 1
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T04:43:19.556529Z",
+        "report_id": "17924688492",
+        "row_count": 3
       }
     },
     "playlist_combined_a2": {
@@ -12420,6 +12495,11 @@
         "create_time": "2026-12-11T08:53:01.316892Z",
         "report_id": "17918650538",
         "row_count": 1
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T05:06:05.007589Z",
+        "report_id": "20915503109",
+        "row_count": 3
       }
     },
     "playlist_device_os_a2": {
@@ -13277,6 +13357,11 @@
         "create_time": "2026-12-11T10:28:07.761034Z",
         "report_id": "17921114040",
         "row_count": 1
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T05:02:35.503013Z",
+        "report_id": "17925005703",
+        "row_count": 3
       }
     },
     "playlist_playback_location_a2": {
@@ -14134,6 +14219,11 @@
         "create_time": "2026-12-11T08:54:48.194993Z",
         "report_id": "17918623785",
         "row_count": 1
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T04:21:52.415382Z",
+        "report_id": "17924367864",
+        "row_count": 3
       }
     },
     "playlist_province_a2": {
@@ -14991,6 +15081,11 @@
         "create_time": "2026-12-11T09:06:41.096318Z",
         "report_id": "17919030236",
         "row_count": 0
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T04:25:56.379440Z",
+        "report_id": "17924485954",
+        "row_count": 2
       }
     },
     "playlist_traffic_source_a2": {
@@ -15848,6 +15943,11 @@
         "create_time": "2026-12-11T10:21:14.615938Z",
         "report_id": "17920817255",
         "row_count": 1
+      },
+      "2026-12-10": {
+        "create_time": "2026-12-12T04:13:03.402677Z",
+        "report_id": "20914805139",
+        "row_count": 3
       }
     }
   },
@@ -15873,7 +15973,7 @@
     "playlist_province_a2": "0c217b96-e686-44cc-9daf-7651980893b0",
     "playlist_traffic_source_a2": "2f9ca6e0-4576-40ed-98ba-9cb41adb4726"
   },
-  "last_run": "2026-12-11T18:25:31.812687+00:00",
+  "last_run": "2026-12-12T17:03:54.688577+00:00",
   "offered": [
     "channel_annotations_a1",
     "channel_basic_a3",
@@ -15897,12 +15997,6 @@
     "playlist_traffic_source_a2"
   ],
   "runs": [
-    {
-      "at": "2026-10-22T07:26:16.537561+00:00",
-      "backfilled": 0,
-      "failed": 0,
-      "new": 2
-    },
     {
       "at": "2026-10-23T07:19:56.958773+00:00",
       "backfilled": 6,
@@ -16254,6 +16348,12 @@
     {
       "at": "2026-12-11T18:25:31.812687+00:00",
       "backfilled": 20,
+      "failed": 0,
+      "new": 20
+    },
+    {
+      "at": "2026-12-12T17:03:54.688577+00:00",
+      "backfilled": 11,
       "failed": 0,
       "new": 20
     }

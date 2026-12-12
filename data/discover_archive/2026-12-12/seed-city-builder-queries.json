@@ -1,0 +1,173 @@
+{
+ "cat": 8,
+ "date": "2026-12-12",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "multiplayer city builder",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "gta vice city",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "simcity 4",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "urbek city builder",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "farthest frontier",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "cityrt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "viking city builder",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "kingdoms reborn",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "songs of syx",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "bob the builder",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "timberborn",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "caesar 3",
+   "rise": 180
+  },
+  {
+   "breakout": false,
+   "query": "city builder games online",
+   "rise": 170
+  },
+  {
+   "breakout": false,
+   "query": "frostpunk",
+   "rise": 150
+  }
+ ],
+ "seed": "city builder",
+ "top": [
+  {
+   "query": "city builder game",
+   "score": 100
+  },
+  {
+   "query": "city builder games",
+   "score": 92
+  },
+  {
+   "query": "best city builder",
+   "score": 45
+  },
+  {
+   "query": "best city builder games",
+   "score": 17
+  },
+  {
+   "query": "sim city",
+   "score": 17
+  },
+  {
+   "query": "city builder games online",
+   "score": 16
+  },
+  {
+   "query": "caesar 3",
+   "score": 16
+  },
+  {
+   "query": "city builder online",
+   "score": 15
+  },
+  {
+   "query": "multiplayer city builder",
+   "score": 14
+  },
+  {
+   "query": "gta vice city",
+   "score": 11
+  },
+  {
+   "query": "pokemon team builder",
+   "score": 10
+  },
+  {
+   "query": "frostpunk",
+   "score": 9
+  },
+  {
+   "query": "valheim city builder",
+   "score": 8
+  },
+  {
+   "query": "simcity 4",
+   "score": 6
+  },
+  {
+   "query": "simcity",
+   "score": 5
+  },
+  {
+   "query": "urbek city builder",
+   "score": 2
+  },
+  {
+   "query": "farthest frontier",
+   "score": 1
+  },
+  {
+   "query": "cityrt",
+   "score": 1
+  },
+  {
+   "query": "viking city builder",
+   "score": 1
+  },
+  {
+   "query": "kingdoms reborn",
+   "score": 1
+  },
+  {
+   "query": "songs of syx",
+   "score": 0
+  },
+  {
+   "query": "bob the builder",
+   "score": 0
+  },
+  {
+   "query": "timberborn",
+   "score": 0
+  }
+ ]
+}

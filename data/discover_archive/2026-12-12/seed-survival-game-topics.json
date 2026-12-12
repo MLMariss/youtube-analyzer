@@ -1,0 +1,167 @@
+{
+ "cat": 8,
+ "date": "2026-12-12",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/g/11vkn1dtkc",
+   "rise": null,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11rfs9jhzp",
+   "rise": null,
+   "title": "Raft® Survival: Sandbox Game",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11f7bq91sl",
+   "rise": null,
+   "title": "Identity V",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0vpvzzc",
+   "rise": null,
+   "title": "Dying Light",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11fjwxh5j6",
+   "rise": null,
+   "title": "Apex Legends",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/013c9xk7",
+   "rise": 50,
+   "title": "ARK: Survival Evolved",
+   "type": "Survival game"
+  }
+ ],
+ "seed": "survival game",
+ "top": [
+  {
+   "mid": "/g/11bvsrjh30",
+   "score": 100,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02psyd2",
+   "score": 19,
+   "title": "Zombie",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/1217cnnq",
+   "score": 14,
+   "title": "Horror game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01qf5x",
+   "score": 10,
+   "title": "Survival horror",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01z747",
+   "score": 6,
+   "title": "Multiplayer video game",
+   "type": "Gameplay"
+  },
+  {
+   "mid": "/m/013c9xk7",
+   "score": 5,
+   "title": "ARK: Survival Evolved",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/03s0c",
+   "score": 5,
+   "title": "Island",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04f3w5j",
+   "score": 4,
+   "title": "Open world",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/05l9r9",
+   "score": 3,
+   "title": "Cooperative video game",
+   "type": "Gameplay"
+  },
+  {
+   "mid": "/m/04tr8s",
+   "score": 3,
+   "title": "PC game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11sjch2yf_",
+   "score": 3,
+   "title": "Last War: Survival Game",
+   "type": "Mobile game"
+  },
+  {
+   "mid": "/m/02x9hs",
+   "score": 3,
+   "title": "Shooter game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03npn",
+   "score": 3,
+   "title": "Horror",
+   "type": "Film genre"
+  },
+  {
+   "mid": "/m/04951x",
+   "score": 3,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11vkn1dtkc",
+   "score": 1,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "mid": "/g/11rfs9jhzp",
+   "score": 0,
+   "title": "Raft® Survival: Sandbox Game",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/g/11f7bq91sl",
+   "score": 0,
+   "title": "Identity V",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/0vpvzzc",
+   "score": 0,
+   "title": "Dying Light",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/g/11fjwxh5j6",
+   "score": 0,
+   "title": "Apex Legends",
+   "type": "Video game"
+  }
+ ]
+}

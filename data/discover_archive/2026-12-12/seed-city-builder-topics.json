@@ -1,0 +1,254 @@
+{
+ "cat": 8,
+ "date": "2026-12-12",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/02j8z",
+   "rise": null,
+   "title": "Evolution",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11r3t41w10",
+   "rise": null,
+   "title": "Idle City Builder: Tycoon Game",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11zj6_0l_4",
+   "rise": null,
+   "title": "Steel Artery: Train City Builder",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0828v",
+   "rise": null,
+   "title": "World Wide Web",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/012sdh12",
+   "rise": null,
+   "title": "RimWorld",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11n0f6zpw1",
+   "rise": null,
+   "title": "Medieval Dynasty",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0xbm",
+   "rise": null,
+   "title": "Arsenal F.C.",
+   "type": "Soccer club"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0dx1j",
+   "rise": null,
+   "title": "Town",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03hf_rm",
+   "rise": null,
+   "title": "Strategy video game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/082cb",
+   "rise": null,
+   "title": "War",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0dmyvh",
+   "rise": null,
+   "title": "Unity",
+   "type": "Game engine"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11ybxr61v1",
+   "rise": null,
+   "title": "Town to City",
+   "type": "Computer game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/016ddc",
+   "rise": 350,
+   "title": "SimCity 4",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/120zjhcx",
+   "rise": 200,
+   "title": "Simulation video game",
+   "type": "Game type"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0ddct",
+   "rise": 70,
+   "title": "Piracy",
+   "type": "Topic"
+  }
+ ],
+ "seed": "city builder",
+ "top": [
+  {
+   "mid": "/m/01n32",
+   "score": 100,
+   "title": "City",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/038_hy",
+   "score": 95,
+   "title": "City-building game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/016ddc",
+   "score": 10,
+   "title": "SimCity 4",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/02q69n_",
+   "score": 9,
+   "title": "SimCity",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/02j8z",
+   "score": 9,
+   "title": "Evolution",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11r3t41w10",
+   "score": 8,
+   "title": "Idle City Builder: Tycoon Game",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/120zjhcx",
+   "score": 8,
+   "title": "Simulation video game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/g/11gnq7g2qp",
+   "score": 6,
+   "title": "Valheim",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 6,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11zj6_0l_4",
+   "score": 5,
+   "title": "Steel Artery: Train City Builder",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/01z747",
+   "score": 5,
+   "title": "Multiplayer video game",
+   "type": "Gameplay"
+  },
+  {
+   "mid": "/m/0h793j",
+   "score": 4,
+   "title": "Civilization",
+   "type": "Series"
+  },
+  {
+   "mid": "/m/0ddct",
+   "score": 4,
+   "title": "Piracy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0cvr2",
+   "score": 4,
+   "title": "Roguelike",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0828v",
+   "score": 4,
+   "title": "World Wide Web",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/012sdh12",
+   "score": 3,
+   "title": "RimWorld",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11n0f6zpw1",
+   "score": 3,
+   "title": "Medieval Dynasty",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/0xbm",
+   "score": 3,
+   "title": "Arsenal F.C.",
+   "type": "Soccer club"
+  },
+  {
+   "mid": "/m/0dx1j",
+   "score": 3,
+   "title": "Town",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03hf_rm",
+   "score": 3,
+   "title": "Strategy video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/082cb",
+   "score": 3,
+   "title": "War",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0dmyvh",
+   "score": 3,
+   "title": "Unity",
+   "type": "Game engine"
+  },
+  {
+   "mid": "/g/11ybxr61v1",
+   "score": 2,
+   "title": "Town to City",
+   "type": "Computer game"
+  }
+ ]
+}

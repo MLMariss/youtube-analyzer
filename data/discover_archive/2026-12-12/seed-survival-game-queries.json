@@ -1,0 +1,236 @@
+{
+ "cat": 8,
+ "date": "2026-12-12",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "jurassic park survival release date",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best budget phone",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "game awards 2026",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "jurassic park survival game release date",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "vintage story",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best seo tool",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "v rising",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "scum",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "survival of the fittest",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best hiking boots",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "pixel survival game 3",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "dune awakening",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "world war z game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "medieval zombie game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "the lost wild",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "jurassic park video game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "state of decay 3",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "surviving the game as a barbarian",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "loaded",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "the game awards 2026",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "jurassic survival game",
+   "rise": 90
+  },
+  {
+   "breakout": false,
+   "query": "jurassic survival",
+   "rise": 70
+  },
+  {
+   "breakout": false,
+   "query": "ark survival",
+   "rise": 60
+  },
+  {
+   "breakout": false,
+   "query": "ark",
+   "rise": 50
+  },
+  {
+   "breakout": false,
+   "query": "ark game",
+   "rise": 50
+  }
+ ],
+ "seed": "survival game",
+ "top": [
+  {
+   "query": "survival games",
+   "score": 100
+  },
+  {
+   "query": "game zombie survival",
+   "score": 79
+  },
+  {
+   "query": "zombie survival",
+   "score": 69
+  },
+  {
+   "query": "game of survival",
+   "score": 68
+  },
+  {
+   "query": "zombie game",
+   "score": 67
+  },
+  {
+   "query": "survival horror",
+   "score": 58
+  },
+  {
+   "query": "survival horror game",
+   "score": 58
+  },
+  {
+   "query": "best survival game",
+   "score": 49
+  },
+  {
+   "query": "survival game pc",
+   "score": 34
+  },
+  {
+   "query": "roblox survival game",
+   "score": 31
+  },
+  {
+   "query": "last survival game",
+   "score": 31
+  },
+  {
+   "query": "last survival",
+   "score": 30
+  },
+  {
+   "query": "island survival",
+   "score": 29
+  },
+  {
+   "query": "survival island game",
+   "score": 29
+  },
+  {
+   "query": "free survival game",
+   "score": 27
+  },
+  {
+   "query": "ark survival",
+   "score": 24
+  },
+  {
+   "query": "ark",
+   "score": 23
+  },
+  {
+   "query": "ark game",
+   "score": 23
+  },
+  {
+   "query": "survival game download",
+   "score": 22
+  },
+  {
+   "query": "best survival games",
+   "score": 21
+  },
+  {
+   "query": "survival game online",
+   "score": 21
+  },
+  {
+   "query": "new survival game",
+   "score": 17
+  },
+  {
+   "query": "minecraft survival game",
+   "score": 15
+  },
+  {
+   "query": "zombie games",
+   "score": 13
+  },
+  {
+   "query": "jurassic survival game",
+   "score": 13
+  }
+ ]
+}
