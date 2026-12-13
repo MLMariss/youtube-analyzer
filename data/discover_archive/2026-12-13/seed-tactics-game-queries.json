@@ -1,0 +1,24 @@
+{
+ "cat": 8,
+ "date": "2026-12-13",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "adventure tactics board game",
+   "rise": null
+  }
+ ],
+ "seed": "tactics game",
+ "top": [
+  {
+   "query": "team tactics game",
+   "score": 100
+  },
+  {
+   "query": "adventure tactics board game",
+   "score": 13
+  }
+ ]
+}

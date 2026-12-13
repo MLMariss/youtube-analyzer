@@ -1,0 +1,236 @@
+{
+ "cat": 8,
+ "date": "2026-12-13",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "trib",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mottle game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mottle",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "japanese strategy game nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "trib meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "stratego meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mottle meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "othello meaning",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "is trib a strategy game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "foremost",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "three musketeers",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "son of frankenstein",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "gendarme hat",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "gendarme",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "lotr strategy game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "ephron novelist",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "marriage game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "classic strategy board games",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "nelson's catchphrase on the simpsons",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "aragorn alias",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "novelist ephron nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "diadem",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "a votre",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "sacagawea",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "nelson's catchphrase",
+   "rise": null
+  }
+ ],
+ "seed": "strategy game",
+ "top": [
+  {
+   "query": "strategy games",
+   "score": 100
+  },
+  {
+   "query": "the strategy game",
+   "score": 84
+  },
+  {
+   "query": "board game",
+   "score": 79
+  },
+  {
+   "query": "board game strategy",
+   "score": 76
+  },
+  {
+   "query": "best strategy game",
+   "score": 58
+  },
+  {
+   "query": "strategy board games",
+   "score": 37
+  },
+  {
+   "query": "war strategy game",
+   "score": 31
+  },
+  {
+   "query": "war game",
+   "score": 30
+  },
+  {
+   "query": "games of strategy",
+   "score": 27
+  },
+  {
+   "query": "battle game",
+   "score": 27
+  },
+  {
+   "query": "best strategy games",
+   "score": 22
+  },
+  {
+   "query": "go strategy game",
+   "score": 18
+  },
+  {
+   "query": "go game",
+   "score": 17
+  },
+  {
+   "query": "strategy game online",
+   "score": 16
+  },
+  {
+   "query": "trib",
+   "score": 16
+  },
+  {
+   "query": "trib game",
+   "score": 15
+  },
+  {
+   "query": "japanese strategy game",
+   "score": 15
+  },
+  {
+   "query": "othello game",
+   "score": 13
+  },
+  {
+   "query": "mottle game",
+   "score": 13
+  },
+  {
+   "query": "othello",
+   "score": 12
+  },
+  {
+   "query": "mottle",
+   "score": 12
+  },
+  {
+   "query": "best strategy board game",
+   "score": 12
+  },
+  {
+   "query": "stratego",
+   "score": 12
+  },
+  {
+   "query": "stratego game",
+   "score": 11
+  },
+  {
+   "query": "real time strategy game",
+   "score": 11
+  }
+ ]
+}

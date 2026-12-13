@@ -1,0 +1,280 @@
+{
+ "cat": 8,
+ "date": "2026-12-13",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/04n3w2r",
+   "rise": null,
+   "title": "League of Legends",
+   "type": "Online game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11c5s5hrvg",
+   "rise": null,
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01fx__",
+   "rise": null,
+   "title": "XCOM",
+   "type": "Video game series"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0dvzv",
+   "rise": null,
+   "title": "Final Fantasy VII",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11mmk_fsh3",
+   "rise": null,
+   "title": "large",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05l9r9",
+   "rise": null,
+   "title": "Cooperative video game",
+   "type": "Gameplay"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05542",
+   "rise": null,
+   "title": "Mecha",
+   "type": "Literary genre"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06mnr",
+   "rise": null,
+   "title": "Statistics",
+   "type": "Discipline"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c6mtw",
+   "rise": null,
+   "title": "Tactics",
+   "type": "Game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/019qky",
+   "rise": null,
+   "title": "Dragon Quest",
+   "type": "Series"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0434zw",
+   "rise": null,
+   "title": "Strategy guide",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02hjn4",
+   "rise": null,
+   "title": "Single-player video game",
+   "type": "Gameplay"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0f1tg",
+   "rise": 350,
+   "title": "Strategy game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11t79mnn27",
+   "rise": 100,
+   "title": "Tactics Ogre Reborn",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/04_0qz_",
+   "rise": 90,
+   "title": "Gears of War",
+   "type": "Series"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/028jm0",
+   "rise": 50,
+   "title": "Nintendo DS",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/02mz1d",
+   "rise": 50,
+   "title": "Review",
+   "type": "Topic"
+  }
+ ],
+ "seed": "tactics game",
+ "top": [
+  {
+   "mid": "/m/01mw1",
+   "score": 100,
+   "title": "Video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07rxr",
+   "score": 83,
+   "title": "Tactic",
+   "type": "Method"
+  },
+  {
+   "mid": "/m/02ywx",
+   "score": 59,
+   "title": "Final Fantasy",
+   "type": "Series"
+  },
+  {
+   "mid": "/m/0dvp7",
+   "score": 48,
+   "title": "Final Fantasy Tactics",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/029k91",
+   "score": 18,
+   "title": "Tactics Ogre",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/02p7pxx",
+   "score": 15,
+   "title": "Turn-based tactics",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 14,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/03877",
+   "score": 13,
+   "title": "Game Boy Advance",
+   "type": "Video game console"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 12,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11t79mnn27",
+   "score": 9,
+   "title": "Tactics Ogre Reborn",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/027mpg",
+   "score": 9,
+   "title": "Final Fantasy Tactics Advance",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/012dv9_z",
+   "score": 8,
+   "title": "Final Fantasy Tactics",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/g/11h7z7j2x0",
+   "score": 8,
+   "title": "Teamfight Tactics",
+   "type": "Online game"
+  },
+  {
+   "mid": "/m/01s370",
+   "score": 8,
+   "title": "Fire Emblem",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/02mz1d",
+   "score": 8,
+   "title": "Review",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04_0qz_",
+   "score": 8,
+   "title": "Gears of War",
+   "type": "Series"
+  },
+  {
+   "mid": "/m/0dv3zf",
+   "score": 8,
+   "title": "Game Boy",
+   "type": "Game console"
+  },
+  {
+   "mid": "/m/0403l3g",
+   "score": 8,
+   "title": "Role-playing video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/028jm0",
+   "score": 7,
+   "title": "Nintendo DS",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/0f1tg",
+   "score": 7,
+   "title": "Strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04n3w2r",
+   "score": 7,
+   "title": "League of Legends",
+   "type": "Online game"
+  },
+  {
+   "mid": "/g/11c5s5hrvg",
+   "score": 5,
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/01fx__",
+   "score": 5,
+   "title": "XCOM",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/0dvzv",
+   "score": 5,
+   "title": "Final Fantasy VII",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11mmk_fsh3",
+   "score": 4,
+   "title": "large",
+   "type": "Topic"
+  }
+ ]
+}

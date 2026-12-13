@@ -1,0 +1,261 @@
+{
+ "cat": 8,
+ "date": "2026-12-13",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/0c5g7",
+   "rise": null,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0157xl",
+   "rise": null,
+   "title": "Tutorial",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03bx46v",
+   "rise": null,
+   "title": "Player versus environment",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0zwkfmn",
+   "rise": null,
+   "title": "Deck-building game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/026bs1g",
+   "rise": null,
+   "title": "Roblox",
+   "type": "Online game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03g9v2",
+   "rise": null,
+   "title": "Military base",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11rfsctfg_",
+   "rise": null,
+   "title": "Palworld",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11qg_c03j7",
+   "rise": null,
+   "title": "create",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/083vt",
+   "rise": null,
+   "title": "Wood",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/025zzc",
+   "rise": null,
+   "title": "Action game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03qcgj7",
+   "rise": 300,
+   "title": "Tower defense",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03hf_rm",
+   "rise": 300,
+   "title": "Strategy video game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/07b7r",
+   "rise": 200,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/04951x",
+   "rise": 170,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0vpk6by",
+   "rise": 90,
+   "title": "Clash of Clans",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/05l9r9",
+   "rise": 60,
+   "title": "Cooperative video game",
+   "type": "Gameplay"
+  }
+ ],
+ "seed": "base building game",
+ "top": [
+  {
+   "mid": "/g/11szc75bst",
+   "score": 100,
+   "title": "Base building",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01mw1",
+   "score": 71,
+   "title": "Video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0cgh4",
+   "score": 50,
+   "title": "Building",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0c5g7",
+   "score": 36,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11bvsrjh30",
+   "score": 31,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11my1t41tp",
+   "score": 28,
+   "title": "good",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04951x",
+   "score": 27,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0157xl",
+   "score": 26,
+   "title": "Tutorial",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03qcgj7",
+   "score": 24,
+   "title": "Tower defense",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02psyd2",
+   "score": 23,
+   "title": "Zombie",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03bx46v",
+   "score": 22,
+   "title": "Player versus environment",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03hf_rm",
+   "score": 19,
+   "title": "Strategy video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/05l9r9",
+   "score": 15,
+   "title": "Cooperative video game",
+   "type": "Gameplay"
+  },
+  {
+   "mid": "/m/02dpv4",
+   "score": 15,
+   "title": "Gameplay",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0zwkfmn",
+   "score": 15,
+   "title": "Deck-building game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0vpk6by",
+   "score": 15,
+   "title": "Clash of Clans",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 15,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/026bs1g",
+   "score": 15,
+   "title": "Roblox",
+   "type": "Online game"
+  },
+  {
+   "mid": "/m/03g9v2",
+   "score": 12,
+   "title": "Military base",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11rfsctfg_",
+   "score": 9,
+   "title": "Palworld",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/g/11qg_c03j7",
+   "score": 9,
+   "title": "create",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/083vt",
+   "score": 7,
+   "title": "Wood",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/025zzc",
+   "score": 7,
+   "title": "Action game",
+   "type": "Topic"
+  }
+ ]
+}

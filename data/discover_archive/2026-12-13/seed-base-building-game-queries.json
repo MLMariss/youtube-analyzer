@@ -1,0 +1,60 @@
+{
+ "cat": 8,
+ "date": "2026-12-13",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "space base",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "7 days to die",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "rimworld",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "enshrouded",
+   "rise": 100
+  },
+  {
+   "breakout": false,
+   "query": "survival base building games",
+   "rise": 90
+  }
+ ],
+ "seed": "base building game",
+ "top": [
+  {
+   "query": "base building games",
+   "score": 100
+  },
+  {
+   "query": "survival base building games",
+   "score": 25
+  },
+  {
+   "query": "enshrouded",
+   "score": 22
+  },
+  {
+   "query": "space base",
+   "score": 9
+  },
+  {
+   "query": "7 days to die",
+   "score": 2
+  },
+  {
+   "query": "rimworld",
+   "score": 1
+  }
+ ]
+}
