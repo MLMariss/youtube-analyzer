@@ -1,0 +1,280 @@
+{
+ "cat": 8,
+ "date": "2026-12-14",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/0b6kgp0",
+   "rise": null,
+   "title": "Hero Factory",
+   "type": "Action figure"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02spk",
+   "rise": null,
+   "title": "Encryption",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11h6vnrgjp",
+   "rise": null,
+   "title": "Mario's Cement Factory",
+   "type": "Arcade game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11bc6qfz3f",
+   "rise": null,
+   "title": "Card Factory",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/012crmpf",
+   "rise": null,
+   "title": "The Game Awards",
+   "type": "Award"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11qgyx841h",
+   "rise": null,
+   "title": "Poppy Playtime",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11qbrjv1tc",
+   "rise": null,
+   "title": "Guide",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07b5pv",
+   "rise": null,
+   "title": "Harvest Moon",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/014zdl",
+   "rise": null,
+   "title": "Explosion",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11fmzt2hdw",
+   "rise": null,
+   "title": "Marvelous Rune Factory 4 Special",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04q1x3q",
+   "rise": null,
+   "title": "Puzzle",
+   "type": "Game genre"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11sqckkpr7",
+   "rise": null,
+   "title": "Poppy Playtime",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/09zztn",
+   "rise": null,
+   "title": "Purble Place",
+   "type": "Computer game"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11h0mbh6m",
+   "rise": 500,
+   "title": "J.Crew",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/01mtt",
+   "rise": 100,
+   "title": "Playing card game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/020vl",
+   "rise": 90,
+   "title": "Chocolate",
+   "type": "Food"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/015ll",
+   "rise": 40,
+   "title": "Board game",
+   "type": "Game type"
+  }
+ ],
+ "seed": "factory game",
+ "top": [
+  {
+   "mid": "/m/0168g6",
+   "score": 100,
+   "title": "Factory",
+   "type": "Building use"
+  },
+  {
+   "mid": "/m/06ztw50",
+   "score": 91,
+   "title": "Rune Factory",
+   "type": "Game series"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 46,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/01mtt",
+   "score": 33,
+   "title": "Playing card game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/026d4ft",
+   "score": 26,
+   "title": "Factory reset",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/028jm0",
+   "score": 20,
+   "title": "Nintendo DS",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/020vl",
+   "score": 20,
+   "title": "Chocolate",
+   "type": "Food"
+  },
+  {
+   "mid": "/g/11y0558vqd",
+   "score": 19,
+   "title": "Factory Of Games",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02rfnb",
+   "score": 18,
+   "title": "Story of Seasons",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/0b6kgp0",
+   "score": 17,
+   "title": "Hero Factory",
+   "type": "Action figure"
+  },
+  {
+   "mid": "/g/11h0mbh6m",
+   "score": 17,
+   "title": "J.Crew",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0gx_l9y",
+   "score": 17,
+   "title": "Rune Factory 4",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11rst89hs",
+   "score": 16,
+   "title": "The Cheesecake Factory",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02spk",
+   "score": 16,
+   "title": "Encryption",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11h6vnrgjp",
+   "score": 11,
+   "title": "Mario's Cement Factory",
+   "type": "Arcade game"
+  },
+  {
+   "mid": "/g/11bc6qfz3f",
+   "score": 11,
+   "title": "Card Factory",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/012crmpf",
+   "score": 10,
+   "title": "The Game Awards",
+   "type": "Award"
+  },
+  {
+   "mid": "/g/11qgyx841h",
+   "score": 9,
+   "title": "Poppy Playtime",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11qbrjv1tc",
+   "score": 8,
+   "title": "Guide",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07b5pv",
+   "score": 8,
+   "title": "Harvest Moon",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/014zdl",
+   "score": 7,
+   "title": "Explosion",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11fmzt2hdw",
+   "score": 7,
+   "title": "Marvelous Rune Factory 4 Special",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04q1x3q",
+   "score": 7,
+   "title": "Puzzle",
+   "type": "Game genre"
+  },
+  {
+   "mid": "/g/11sqckkpr7",
+   "score": 7,
+   "title": "Poppy Playtime",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/09zztn",
+   "score": 6,
+   "title": "Purble Place",
+   "type": "Computer game"
+  }
+ ]
+}

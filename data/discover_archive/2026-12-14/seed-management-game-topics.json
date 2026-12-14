@@ -1,0 +1,308 @@
+{
+ "cat": 8,
+ "date": "2026-12-14",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/019qb_",
+   "rise": null,
+   "title": "Search engine optimization",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02_7t",
+   "rise": null,
+   "title": "Finance",
+   "type": "Academic discipline"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11dxbqv_2s",
+   "rise": null,
+   "title": "Xbox Game Pass",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03cfcnf",
+   "rise": null,
+   "title": "Cable management",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/065krz",
+   "rise": null,
+   "title": "Indie game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/020fb2",
+   "rise": null,
+   "title": "Cafe",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04gb7",
+   "rise": null,
+   "title": "Law",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02psyd2",
+   "rise": null,
+   "title": "Zombie",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0bm_gz",
+   "rise": null,
+   "title": "Business simulation game",
+   "type": "Game genre"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c5g7",
+   "rise": null,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07xyvk",
+   "rise": null,
+   "title": "Coffeemaker",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/011s0",
+   "rise": null,
+   "title": "Advertising",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01bc25",
+   "rise": null,
+   "title": "Wealth",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/120z18l3",
+   "rise": 300,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/07n4p",
+   "rise": 150,
+   "title": "Time management",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/015ll",
+   "rise": 120,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0g4gr",
+   "rise": 80,
+   "title": "Marketing",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03pty",
+   "rise": 70,
+   "title": "Hotel",
+   "type": "Accommodation type"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/01g9np",
+   "rise": 70,
+   "title": "Management system",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/02wxtgw",
+   "rise": 60,
+   "title": "Android",
+   "type": "Operating system"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/04tr8s",
+   "rise": 60,
+   "title": "PC game",
+   "type": "Topic"
+  }
+ ],
+ "seed": "management game",
+ "top": [
+  {
+   "mid": "/m/04_tv",
+   "score": 100,
+   "title": "Management",
+   "type": "Field of study"
+  },
+  {
+   "mid": "/m/085n4",
+   "score": 26,
+   "title": "Website",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 11,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/g/120zjhcx",
+   "score": 9,
+   "title": "Simulation video game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/0bwzm",
+   "score": 8,
+   "title": "Simulation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/05h2ppk",
+   "score": 7,
+   "title": "Business game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07n4p",
+   "score": 6,
+   "title": "Time management",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07c_l",
+   "score": 6,
+   "title": "Time",
+   "type": "Dimension"
+  },
+  {
+   "mid": "/m/02q9lq2",
+   "score": 6,
+   "title": "Resource",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03pty",
+   "score": 5,
+   "title": "Hotel",
+   "type": "Accommodation type"
+  },
+  {
+   "mid": "/g/120z18l3",
+   "score": 5,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "mid": "/m/04tr8s",
+   "score": 5,
+   "title": "PC game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/06l8d",
+   "score": 5,
+   "title": "Restaurant",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01mf0",
+   "score": 4,
+   "title": "Software",
+   "type": "Software type"
+  },
+  {
+   "mid": "/m/019qb_",
+   "score": 4,
+   "title": "Search engine optimization",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02_7t",
+   "score": 4,
+   "title": "Finance",
+   "type": "Academic discipline"
+  },
+  {
+   "mid": "/m/02wxtgw",
+   "score": 4,
+   "title": "Android",
+   "type": "Operating system"
+  },
+  {
+   "mid": "/m/0g4gr",
+   "score": 4,
+   "title": "Marketing",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01g9np",
+   "score": 4,
+   "title": "Management system",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11dxbqv_2s",
+   "score": 3,
+   "title": "Xbox Game Pass",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03cfcnf",
+   "score": 3,
+   "title": "Cable management",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/065krz",
+   "score": 3,
+   "title": "Indie game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/020fb2",
+   "score": 3,
+   "title": "Cafe",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04gb7",
+   "score": 2,
+   "title": "Law",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02psyd2",
+   "score": 2,
+   "title": "Zombie",
+   "type": "Topic"
+  }
+ ]
+}

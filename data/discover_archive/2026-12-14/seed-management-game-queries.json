@@ -1,0 +1,183 @@
+{
+ "cat": 8,
+ "date": "2026-12-14",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "best seo tool",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best running shoes",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best budget phone",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "playstation account management",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "miss management game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "management idoyourjob",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "steam game server account management",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best travel backpack",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best pizza recipe",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best laptops",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best office chair",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best coffee maker",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "mind management board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best hiking boots",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "waste management stock",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "hotel management game",
+   "rise": 70
+  }
+ ],
+ "seed": "management game",
+ "top": [
+  {
+   "query": "management games",
+   "score": 100
+  },
+  {
+   "query": "time management game",
+   "score": 36
+  },
+  {
+   "query": "best management games",
+   "score": 19
+  },
+  {
+   "query": "hotel management game",
+   "score": 17
+  },
+  {
+   "query": "best seo tool",
+   "score": 12
+  },
+  {
+   "query": "best running shoes",
+   "score": 10
+  },
+  {
+   "query": "resource management games",
+   "score": 9
+  },
+  {
+   "query": "best budget phone",
+   "score": 8
+  },
+  {
+   "query": "playstation account management",
+   "score": 8
+  },
+  {
+   "query": "management simulation games",
+   "score": 8
+  },
+  {
+   "query": "google",
+   "score": 7
+  },
+  {
+   "query": "waste management",
+   "score": 7
+  },
+  {
+   "query": "miss management game",
+   "score": 7
+  },
+  {
+   "query": "management idoyourjob",
+   "score": 6
+  },
+  {
+   "query": "steam game server account management",
+   "score": 6
+  },
+  {
+   "query": "best travel backpack",
+   "score": 4
+  },
+  {
+   "query": "best pizza recipe",
+   "score": 4
+  },
+  {
+   "query": "best laptops",
+   "score": 4
+  },
+  {
+   "query": "best office chair",
+   "score": 2
+  },
+  {
+   "query": "best coffee maker",
+   "score": 1
+  },
+  {
+   "query": "mind management board game",
+   "score": 1
+  },
+  {
+   "query": "best hiking boots",
+   "score": 1
+  },
+  {
+   "query": "waste management stock",
+   "score": 0
+  }
+ ]
+}

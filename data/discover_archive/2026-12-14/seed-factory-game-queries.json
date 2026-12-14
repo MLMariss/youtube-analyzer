@@ -1,0 +1,236 @@
+{
+ "cat": 8,
+ "date": "2026-12-14",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "purple place",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "bot factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "morrison game factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "game awards announcements games",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "egg factory game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "doc and pies arcade factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "color factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "die hard actor died",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "switch 2 games",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "j crew factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "foundry game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "cheese cake factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "serbian explosives factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "personality disorder",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "gap factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "game awards",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "my mini factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "forex factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "timberborn",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "encrypted game",
+   "rise": 200
+  },
+  {
+   "breakout": false,
+   "query": "rune factory 3",
+   "rise": 190
+  },
+  {
+   "breakout": false,
+   "query": "hero factory game",
+   "rise": 170
+  },
+  {
+   "breakout": false,
+   "query": "rune factory switch",
+   "rise": 160
+  },
+  {
+   "breakout": false,
+   "query": "ball factory game",
+   "rise": 100
+  },
+  {
+   "breakout": false,
+   "query": "factory of games encrypted",
+   "rise": 90
+  }
+ ],
+ "seed": "factory game",
+ "top": [
+  {
+   "query": "the game factory",
+   "score": 100
+  },
+  {
+   "query": "factory games",
+   "score": 84
+  },
+  {
+   "query": "rune factory",
+   "score": 62
+  },
+  {
+   "query": "factory of games",
+   "score": 29
+  },
+  {
+   "query": "card factory",
+   "score": 28
+  },
+  {
+   "query": "chocolate factory",
+   "score": 16
+  },
+  {
+   "query": "rune factory 4",
+   "score": 16
+  },
+  {
+   "query": "harvest moon",
+   "score": 12
+  },
+  {
+   "query": "rune factory 3",
+   "score": 12
+  },
+  {
+   "query": "factory of games encrypted",
+   "score": 12
+  },
+  {
+   "query": "purple place",
+   "score": 11
+  },
+  {
+   "query": "encrypted game",
+   "score": 11
+  },
+  {
+   "query": "rune factory 2",
+   "score": 10
+  },
+  {
+   "query": "cheesecake factory",
+   "score": 10
+  },
+  {
+   "query": "escape game",
+   "score": 10
+  },
+  {
+   "query": "rune factory switch",
+   "score": 10
+  },
+  {
+   "query": "chess game",
+   "score": 10
+  },
+  {
+   "query": "word factory",
+   "score": 9
+  },
+  {
+   "query": "hero factory game",
+   "score": 9
+  },
+  {
+   "query": "harvest moon game",
+   "score": 9
+  },
+  {
+   "query": "ball factory game",
+   "score": 9
+  },
+  {
+   "query": "bot factory",
+   "score": 8
+  },
+  {
+   "query": "morrison game factory",
+   "score": 7
+  },
+  {
+   "query": "game awards announcements games",
+   "score": 6
+  },
+  {
+   "query": "egg factory game",
+   "score": 6
+  }
+ ]
+}

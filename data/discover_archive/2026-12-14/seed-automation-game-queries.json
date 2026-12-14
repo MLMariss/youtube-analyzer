@@ -1,0 +1,73 @@
+{
+ "cat": 8,
+ "date": "2026-12-14",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "satisfactory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "foundry game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best budget phone",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "foundry",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "engine simulator",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "automation games",
+   "rise": 50
+  }
+ ],
+ "seed": "automation game",
+ "top": [
+  {
+   "query": "automation the car company tycoon game",
+   "score": 100
+  },
+  {
+   "query": "automation games",
+   "score": 67
+  },
+  {
+   "query": "best seo tool",
+   "score": 12
+  },
+  {
+   "query": "satisfactory",
+   "score": 3
+  },
+  {
+   "query": "foundry game",
+   "score": 2
+  },
+  {
+   "query": "best budget phone",
+   "score": 2
+  },
+  {
+   "query": "foundry",
+   "score": 2
+  },
+  {
+   "query": "engine simulator",
+   "score": 1
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "cat": 8,
+ "date": "2026-12-14",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/0168g6",
+   "rise": null,
+   "title": "Factory",
+   "type": "Building use"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06l8d",
+   "rise": null,
+   "title": "Restaurant",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c5g7",
+   "rise": null,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0hzp_sf",
+   "rise": null,
+   "title": "Bilibili",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11kq5ghr35",
+   "rise": null,
+   "title": "Claude",
+   "type": "AI"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/082hp",
+   "rise": null,
+   "title": "Web browser",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04sv4",
+   "rise": null,
+   "title": "Microsoft",
+   "type": "Technology company"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/078x4m",
+   "rise": null,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11bvsrjh30",
+   "rise": null,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07k1x",
+   "rise": null,
+   "title": "Tool",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02mz1d",
+   "rise": null,
+   "title": "Review",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/018jrr",
+   "rise": null,
+   "title": "Plan",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03s0c",
+   "rise": null,
+   "title": "Island",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02d_2s",
+   "rise": null,
+   "title": "Patch",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0k5rb",
+   "rise": null,
+   "title": "Workflow",
+   "type": "Software grouping"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/044stn",
+   "rise": null,
+   "title": "Test automation",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03vgrr",
+   "rise": null,
+   "title": "LinkedIn",
+   "type": "Social networking service"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/019qb_",
+   "rise": null,
+   "title": "Search engine optimization",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0bwzm",
+   "rise": 300,
+   "title": "Simulation",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0mkz",
+   "rise": 250,
+   "title": "Artificial intelligence",
+   "type": "Professional field"
+  }
+ ],
+ "seed": "automation game",
+ "top": [
+  {
+   "mid": "/m/017cmr",
+   "score": 100,
+   "title": "Automation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0kynfl1",
+   "score": 60,
+   "title": "Automation",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/0k4j",
+   "score": 30,
+   "title": "Car",
+   "type": "Mode of transport"
+  },
+  {
+   "mid": "/m/0168g6",
+   "score": 21,
+   "title": "Factory",
+   "type": "Building use"
+  },
+  {
+   "mid": "/m/085n4",
+   "score": 18,
+   "title": "Website",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0mkz",
+   "score": 14,
+   "title": "Artificial intelligence",
+   "type": "Professional field"
+  },
+  {
+   "mid": "/m/06l8d",
+   "score": 13,
+   "title": "Restaurant",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0bwzm",
+   "score": 13,
+   "title": "Simulation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0c5g7",
+   "score": 11,
+   "title": "Genre",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0hzp_sf",
+   "score": 11,
+   "title": "Bilibili",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11kq5ghr35",
+   "score": 10,
+   "title": "Claude",
+   "type": "AI"
+  },
+  {
+   "mid": "/m/082hp",
+   "score": 10,
+   "title": "Web browser",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04sv4",
+   "score": 9,
+   "title": "Microsoft",
+   "type": "Technology company"
+  },
+  {
+   "mid": "/m/0gk_mqh",
+   "score": 8,
+   "title": "Forza",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/078x4m",
+   "score": 8,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11bvsrjh30",
+   "score": 8,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07k1x",
+   "score": 8,
+   "title": "Tool",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02mz1d",
+   "score": 8,
+   "title": "Review",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/018jrr",
+   "score": 7,
+   "title": "Plan",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03s0c",
+   "score": 7,
+   "title": "Island",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02d_2s",
+   "score": 7,
+   "title": "Patch",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0k5rb",
+   "score": 6,
+   "title": "Workflow",
+   "type": "Software grouping"
+  },
+  {
+   "mid": "/m/044stn",
+   "score": 6,
+   "title": "Test automation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03vgrr",
+   "score": 6,
+   "title": "LinkedIn",
+   "type": "Social networking service"
+  }
+ ]
+}
