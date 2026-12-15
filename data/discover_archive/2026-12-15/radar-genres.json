@@ -1,0 +1,176 @@
+{
+ "seeds": {
+  "automation game": {
+   "fresh": false,
+   "monthly": 23964,
+   "points": 1.27,
+   "spike": false,
+   "trend": -0.833,
+   "upper": false,
+   "weekly": [
+    140174,
+    51217,
+    18870,
+    16174,
+    9435,
+    9435,
+    9435,
+    10783,
+    9435,
+    9435,
+    9435,
+    9435,
+    9435,
+    9435
+   ]
+  },
+  "base building game": {
+   "fresh": false,
+   "monthly": 18870,
+   "points": 0.5,
+   "spike": false,
+   "trend": null,
+   "upper": true,
+   "weekly": []
+  },
+  "city builder": {
+   "fresh": false,
+   "monthly": 33210,
+   "points": 1.76,
+   "spike": false,
+   "trend": -0.762,
+   "upper": false,
+   "weekly": [
+    159043,
+    75478,
+    24261,
+    18870,
+    18870,
+    18870,
+    18870,
+    17522,
+    17522,
+    16174,
+    14826,
+    16174,
+    18870,
+    9435
+   ]
+  },
+  "colony sim": {
+   "fresh": false,
+   "monthly": 18870,
+   "points": 0.5,
+   "spike": false,
+   "trend": null,
+   "upper": true,
+   "weekly": []
+  },
+  "factory game": {
+   "fresh": false,
+   "monthly": 26983,
+   "points": 1.43,
+   "spike": false,
+   "trend": -0.582,
+   "upper": false,
+   "weekly": [
+    75478,
+    45826,
+    35043,
+    24261,
+    21565,
+    18870,
+    18870,
+    18870,
+    18870,
+    18870,
+    18870,
+    18870,
+    18870,
+    18870
+   ]
+  },
+  "management game": {
+   "fresh": false,
+   "monthly": 70383,
+   "points": 3.73,
+   "spike": false,
+   "trend": -0.875,
+   "upper": false,
+   "weekly": [
+    423217,
+    177913,
+    70087,
+    43130,
+    32348,
+    26957,
+    21565,
+    18870,
+    18870,
+    32348,
+    18870,
+    18870,
+    18870,
+    18870
+   ]
+  },
+  "strategy game": {
+   "fresh": false,
+   "monthly": 56609,
+   "points": 3.0,
+   "spike": false,
+   "trend": -0.713,
+   "upper": false,
+   "weekly": [
+    242609,
+    105130,
+    45826,
+    37739,
+    37739,
+    35043,
+    37739,
+    35043,
+    37739,
+    37739,
+    35043,
+    26957,
+    26957,
+    18870
+   ]
+  },
+  "survival game": {
+   "fresh": false,
+   "monthly": 51703,
+   "points": 2.74,
+   "spike": false,
+   "trend": -0.37,
+   "upper": false,
+   "weekly": [
+    99739,
+    64696,
+    56609,
+    48522,
+    45826,
+    56609,
+    43130,
+    43130,
+    45826,
+    43130,
+    40435,
+    43130,
+    43130,
+    37739
+   ]
+  },
+  "tactics game": {
+   "fresh": false,
+   "monthly": 18870,
+   "points": 0.53,
+   "spike": false,
+   "trend": null,
+   "upper": true,
+   "weekly": []
+  }
+ },
+ "vs": "how to fish"
+}
