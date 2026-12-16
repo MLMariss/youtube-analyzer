@@ -1,6 +1,21 @@
 {
  "actions": [
   {
+   "date": "2026-12-15",
+   "id": "auto-NzdorOVDlw0-2026-12-15",
+   "issue": null,
+   "kind": "tags",
+   "kinds": [
+    "tags"
+   ],
+   "notes": null,
+   "results": {},
+   "situation": null,
+   "source": "detected",
+   "video_id": "NzdorOVDlw0",
+   "watched": true
+  },
+  {
    "date": "2026-12-11",
    "id": "auto-b6AeB2YFv2I-2026-12-11",
    "issue": null,
