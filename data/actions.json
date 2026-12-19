@@ -62,7 +62,6 @@
   },
   {
    "date": "2026-11-19",
-   "detected": true,
    "id": "log-ac8abb27",
    "issue": null,
    "kind": "ab_test",
@@ -101,6 +100,34 @@
      "views": [
       354,
       374
+     ],
+     "z": 0.9
+    },
+    "28": {
+     "after": [
+      "2026-11-20",
+      "2026-12-17"
+     ],
+     "before": [
+      "2026-10-22",
+      "2026-11-18"
+     ],
+     "change": 11.7,
+     "ctr": [
+      5.3,
+      5.92
+     ],
+     "impressions": [
+      4585,
+      3091
+     ],
+     "metric": "ctr",
+     "search_views": null,
+     "tide": null,
+     "verdict": "unclear",
+     "views": [
+      717,
+      625
      ],
      "z": 0.9
     },
