@@ -39,7 +39,39 @@
     "tags"
    ],
    "notes": null,
-   "results": {},
+   "results": {
+    "7": {
+     "after": [
+      "2026-12-16",
+      "2026-12-22"
+     ],
+     "before": [
+      "2026-12-08",
+      "2026-12-14"
+     ],
+     "change": null,
+     "ctr": [
+      0.0,
+      0.0
+     ],
+     "impressions": [
+      9,
+      10
+     ],
+     "metric": "search_views",
+     "search_views": [
+      0,
+      0
+     ],
+     "tide": 1.2,
+     "verdict": "too little data",
+     "views": [
+      3,
+      1
+     ],
+     "z": 0.0
+    }
+   },
    "situation": null,
    "source": "detected",
    "video_id": "NzdorOVDlw0",
