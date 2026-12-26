@@ -1,0 +1,113 @@
+{
+ "cat": 8,
+ "date": "2026-12-26",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "urbek city builder",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "medieval city builder steam sale",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "farthest frontier",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "sim city 4",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "songs of syx",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "post apocalyptic city builder",
+   "rise": null
+  }
+ ],
+ "seed": "city builder",
+ "top": [
+  {
+   "query": "city builder games",
+   "score": 100
+  },
+  {
+   "query": "city builder game",
+   "score": 94
+  },
+  {
+   "query": "best city builder games",
+   "score": 27
+  },
+  {
+   "query": "city builder online",
+   "score": 21
+  },
+  {
+   "query": "sim city",
+   "score": 8
+  },
+  {
+   "query": "sim city builder",
+   "score": 8
+  },
+  {
+   "query": "medieval city builder",
+   "score": 5
+  },
+  {
+   "query": "survival city builder",
+   "score": 4
+  },
+  {
+   "query": "simcity",
+   "score": 3
+  },
+  {
+   "query": "coop city builder",
+   "score": 3
+  },
+  {
+   "query": "urbek city builder",
+   "score": 2
+  },
+  {
+   "query": "pokemon team builder",
+   "score": 1
+  },
+  {
+   "query": "roguelike city builder",
+   "score": 1
+  },
+  {
+   "query": "medieval city builder steam sale",
+   "score": 1
+  },
+  {
+   "query": "farthest frontier",
+   "score": 1
+  },
+  {
+   "query": "sim city 4",
+   "score": 1
+  },
+  {
+   "query": "songs of syx",
+   "score": 1
+  },
+  {
+   "query": "post apocalyptic city builder",
+   "score": 1
+  }
+ ]
+}

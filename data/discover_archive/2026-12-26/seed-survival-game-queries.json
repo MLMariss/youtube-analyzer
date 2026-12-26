@@ -1,0 +1,211 @@
+{
+ "cat": 8,
+ "date": "2026-12-26",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "oxide survival island",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "dying light",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "medieval zombie survival game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "dead by daylight",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "open world farming survival game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "icarus",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "outlast",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "valheim fallout inspired survival game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best seo tool",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "terraria",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "hoverla zombie survival",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "surroundead",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "survival game of texas",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "pixel survival game 3",
+   "rise": 4800
+  },
+  {
+   "breakout": false,
+   "query": "rob run",
+   "rise": 4550
+  },
+  {
+   "breakout": false,
+   "query": "v rising",
+   "rise": 4400
+  },
+  {
+   "breakout": false,
+   "query": "deadmoon survival",
+   "rise": 4200
+  },
+  {
+   "breakout": false,
+   "query": "survival of the fittest mtg",
+   "rise": 4150
+  },
+  {
+   "breakout": false,
+   "query": "survival game steam",
+   "rise": 60
+  },
+  {
+   "breakout": false,
+   "query": "game mode survival",
+   "rise": 50
+  }
+ ],
+ "seed": "survival game",
+ "top": [
+  {
+   "query": "survival games",
+   "score": 100
+  },
+  {
+   "query": "zombie game",
+   "score": 71
+  },
+  {
+   "query": "zombie survival",
+   "score": 70
+  },
+  {
+   "query": "horror game",
+   "score": 55
+  },
+  {
+   "query": "survival horror",
+   "score": 55
+  },
+  {
+   "query": "survival horror game",
+   "score": 55
+  },
+  {
+   "query": "best survival game",
+   "score": 52
+  },
+  {
+   "query": "survival game steam",
+   "score": 43
+  },
+  {
+   "query": "survival game roblox",
+   "score": 35
+  },
+  {
+   "query": "survival island game",
+   "score": 33
+  },
+  {
+   "query": "island survival",
+   "score": 32
+  },
+  {
+   "query": "last survival game",
+   "score": 31
+  },
+  {
+   "query": "survival pc game",
+   "score": 31
+  },
+  {
+   "query": "ark",
+   "score": 24
+  },
+  {
+   "query": "ark game",
+   "score": 23
+  },
+  {
+   "query": "ark survival",
+   "score": 23
+  },
+  {
+   "query": "ark survival game",
+   "score": 22
+  },
+  {
+   "query": "new survival game",
+   "score": 22
+  },
+  {
+   "query": "survival game online",
+   "score": 22
+  },
+  {
+   "query": "best survival games",
+   "score": 21
+  },
+  {
+   "query": "game mode survival",
+   "score": 20
+  },
+  {
+   "query": "survival game download",
+   "score": 20
+  },
+  {
+   "query": "survival game xbox",
+   "score": 17
+  },
+  {
+   "query": "open world survival game",
+   "score": 16
+  },
+  {
+   "query": "zombie survival games",
+   "score": 15
+  }
+ ]
+}

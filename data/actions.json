@@ -9,7 +9,39 @@
     "tags"
    ],
    "notes": null,
-   "results": {},
+   "results": {
+    "7": {
+     "after": [
+      "2026-12-18",
+      "2026-12-24"
+     ],
+     "before": [
+      "2026-12-10",
+      "2026-12-16"
+     ],
+     "change": -41.5,
+     "ctr": [
+      0.0,
+      3.7
+     ],
+     "impressions": [
+      32,
+      27
+     ],
+     "metric": "search_views",
+     "search_views": [
+      4,
+      3
+     ],
+     "tide": 1.28,
+     "verdict": "too little data",
+     "views": [
+      9,
+      5
+     ],
+     "z": -0.6
+    }
+   },
    "situation": null,
    "source": "detected",
    "video_id": "9Dcery3yjBo",
@@ -24,7 +56,39 @@
     "tags"
    ],
    "notes": null,
-   "results": {},
+   "results": {
+    "7": {
+     "after": [
+      "2026-12-18",
+      "2026-12-24"
+     ],
+     "before": [
+      "2026-12-10",
+      "2026-12-16"
+     ],
+     "change": 56.2,
+     "ctr": [
+      8.33,
+      9.6
+     ],
+     "impressions": [
+      72,
+      125
+     ],
+     "metric": "search_views",
+     "search_views": [
+      2,
+      4
+     ],
+     "tide": 1.28,
+     "verdict": "too little data",
+     "views": [
+      15,
+      24
+     ],
+     "z": 0.5
+    }
+   },
    "situation": null,
    "source": "detected",
    "video_id": "7yIZo3YBxYo",

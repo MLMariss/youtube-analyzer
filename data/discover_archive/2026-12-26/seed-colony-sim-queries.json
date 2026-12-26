@@ -1,0 +1,37 @@
+{
+ "cat": 8,
+ "date": "2026-12-26",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "rimworld",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "oxygen not included",
+   "rise": null
+  }
+ ],
+ "seed": "colony sim",
+ "top": [
+  {
+   "query": "colony sim games",
+   "score": 100
+  },
+  {
+   "query": "best colony sim games",
+   "score": 22
+  },
+  {
+   "query": "rimworld",
+   "score": 7
+  },
+  {
+   "query": "oxygen not included",
+   "score": 2
+  }
+ ]
+}

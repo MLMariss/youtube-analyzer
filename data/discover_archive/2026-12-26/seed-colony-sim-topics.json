@@ -1,0 +1,172 @@
+{
+ "cat": 8,
+ "date": "2026-12-26",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/01_lc",
+   "rise": null,
+   "title": "Colony",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/012sdh12",
+   "rise": null,
+   "title": "RimWorld",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11bvsrjh30",
+   "rise": null,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04_tv",
+   "rise": null,
+   "title": "Management",
+   "type": "Field of study"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/011h7q",
+   "rise": null,
+   "title": "Space Colony",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07b7r",
+   "rise": null,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11cs0slxj7",
+   "rise": null,
+   "title": "Oxygen Not Included",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11szc75bst",
+   "rise": null,
+   "title": "Base building",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0cvr2",
+   "rise": null,
+   "title": "Roguelike",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/025wz28",
+   "rise": null,
+   "title": "Dwarf Fortress",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c5g7",
+   "rise": null,
+   "title": "Genre",
+   "type": "Topic"
+  }
+ ],
+ "seed": "colony sim",
+ "top": [
+  {
+   "mid": "/g/120zjhcx",
+   "score": 100,
+   "title": "Simulation video game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/03myz4",
+   "score": 28,
+   "title": "Steam",
+   "type": "Service"
+  },
+  {
+   "mid": "/m/01_lc",
+   "score": 25,
+   "title": "Colony",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/012sdh12",
+   "score": 6,
+   "title": "RimWorld",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11bvsrjh30",
+   "score": 5,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04_tv",
+   "score": 3,
+   "title": "Management",
+   "type": "Field of study"
+  },
+  {
+   "mid": "/m/011h7q",
+   "score": 3,
+   "title": "Space Colony",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 3,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11cs0slxj7",
+   "score": 2,
+   "title": "Oxygen Not Included",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/038_hy",
+   "score": 2,
+   "title": "City-building game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11szc75bst",
+   "score": 2,
+   "title": "Base building",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0cvr2",
+   "score": 1,
+   "title": "Roguelike",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/025wz28",
+   "score": 1,
+   "title": "Dwarf Fortress",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/0c5g7",
+   "score": 1,
+   "title": "Genre",
+   "type": "Topic"
+  }
+ ]
+}

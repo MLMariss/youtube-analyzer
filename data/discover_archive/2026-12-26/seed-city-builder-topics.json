@@ -1,0 +1,240 @@
+{
+ "cat": 8,
+ "date": "2026-12-26",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/081gf",
+   "rise": null,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04951x",
+   "rise": null,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04tr8s",
+   "rise": null,
+   "title": "PC game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/120z18l3",
+   "rise": null,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01634x",
+   "rise": null,
+   "title": "Manchester City F.C.",
+   "type": "Soccer club"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11sw_qxdcg",
+   "rise": null,
+   "title": "Survival City Builder",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11fl9nnt8b",
+   "rise": null,
+   "title": "TheoTown",
+   "type": "Mobile game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02psyd2",
+   "rise": null,
+   "title": "Zombie",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11nn_ng3j9",
+   "rise": null,
+   "title": "Urbek City Builder",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11b70f1fb8",
+   "rise": null,
+   "title": "SimCity BuildIt",
+   "type": "Mobile game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04_tv",
+   "rise": null,
+   "title": "Management",
+   "type": "Field of study"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11bvsrjh30",
+   "rise": null,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11jvn6zy_6",
+   "rise": null,
+   "title": "Manor Lords",
+   "type": "Video game"
+  }
+ ],
+ "seed": "city builder",
+ "top": [
+  {
+   "mid": "/m/01n32",
+   "score": 100,
+   "title": "City",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/038_hy",
+   "score": 97,
+   "title": "City-building game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01z747",
+   "score": 7,
+   "title": "Multiplayer video game",
+   "type": "Gameplay"
+  },
+  {
+   "mid": "/m/081gf",
+   "score": 6,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11gnq7g2qp",
+   "score": 6,
+   "title": "Valheim",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/m/02q69n_",
+   "score": 5,
+   "title": "SimCity",
+   "type": "Video game series"
+  },
+  {
+   "mid": "/m/082hp",
+   "score": 5,
+   "title": "Web browser",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04951x",
+   "score": 4,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04tr8s",
+   "score": 4,
+   "title": "PC game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/120z18l3",
+   "score": 2,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 2,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/120zjhcx",
+   "score": 2,
+   "title": "Simulation video game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/0cgh4",
+   "score": 1,
+   "title": "Building",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0f1tg",
+   "score": 1,
+   "title": "Strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01634x",
+   "score": 1,
+   "title": "Manchester City F.C.",
+   "type": "Soccer club"
+  },
+  {
+   "mid": "/g/11sw_qxdcg",
+   "score": 1,
+   "title": "Survival City Builder",
+   "type": "Survival game"
+  },
+  {
+   "mid": "/g/11fl9nnt8b",
+   "score": 1,
+   "title": "TheoTown",
+   "type": "Mobile game"
+  },
+  {
+   "mid": "/m/02psyd2",
+   "score": 1,
+   "title": "Zombie",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11nn_ng3j9",
+   "score": 1,
+   "title": "Urbek City Builder",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11b70f1fb8",
+   "score": 1,
+   "title": "SimCity BuildIt",
+   "type": "Mobile game"
+  },
+  {
+   "mid": "/m/04_tv",
+   "score": 1,
+   "title": "Management",
+   "type": "Field of study"
+  },
+  {
+   "mid": "/g/11bvsrjh30",
+   "score": 1,
+   "title": "Survival game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11jvn6zy_6",
+   "score": 1,
+   "title": "Manor Lords",
+   "type": "Video game"
+  }
+ ]
+}
