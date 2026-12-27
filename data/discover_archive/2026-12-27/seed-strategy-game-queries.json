@@ -1,0 +1,236 @@
+{
+ "cat": 8,
+ "date": "2026-12-27",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "japanese strategy game nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "dune game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "novelist ephron",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "defilade",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "novelist ephron nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "gendarme hat",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "three musketeers",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "foe of caesar",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "nelson's catchphrase on the simpsons",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "sacagawea",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "smokey bear predecessor",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "defilade game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "2048 game strategy",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "ticket to ride board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "hive game strategy",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "smokey the bear predecessor",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "carcassonne game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "funkoverse strategy game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "exceed all expectations nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "aragorn's alias in the lord of the rings",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "azul board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "7 wonders",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "all out strike nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "up and comer nyt",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "albuquerque isotopes",
+   "rise": null
+  }
+ ],
+ "seed": "strategy game",
+ "top": [
+  {
+   "query": "the strategy game",
+   "score": 100
+  },
+  {
+   "query": "strategy games",
+   "score": 93
+  },
+  {
+   "query": "board game strategy",
+   "score": 77
+  },
+  {
+   "query": "best strategy game",
+   "score": 66
+  },
+  {
+   "query": "war strategy game",
+   "score": 35
+  },
+  {
+   "query": "war game",
+   "score": 34
+  },
+  {
+   "query": "board games strategy",
+   "score": 29
+  },
+  {
+   "query": "best strategy games",
+   "score": 26
+  },
+  {
+   "query": "strategy card game",
+   "score": 25
+  },
+  {
+   "query": "online strategy game",
+   "score": 19
+  },
+  {
+   "query": "japanese strategy game",
+   "score": 17
+  },
+  {
+   "query": "best strategy board game",
+   "score": 14
+  },
+  {
+   "query": "strategy video game",
+   "score": 13
+  },
+  {
+   "query": "war strategy games",
+   "score": 12
+  },
+  {
+   "query": "chess strategy",
+   "score": 12
+  },
+  {
+   "query": "real-time strategy game",
+   "score": 11
+  },
+  {
+   "query": "grand strategy game",
+   "score": 11
+  },
+  {
+   "query": "grand strategy",
+   "score": 10
+  },
+  {
+   "query": "middle earth strategy game",
+   "score": 10
+  },
+  {
+   "query": "real time strategy game",
+   "score": 9
+  },
+  {
+   "query": "turn based strategy game",
+   "score": 9
+  },
+  {
+   "query": "real time strategy",
+   "score": 9
+  },
+  {
+   "query": "best board games",
+   "score": 9
+  },
+  {
+   "query": "best strategy board games",
+   "score": 8
+  },
+  {
+   "query": "middle earth battle strategy game",
+   "score": 8
+  }
+ ]
+}

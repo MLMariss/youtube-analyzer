@@ -1,0 +1,336 @@
+{
+ "cat": 8,
+ "date": "2026-12-27",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/01ld0s",
+   "rise": null,
+   "title": "Catchphrase",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0gwlg",
+   "rise": null,
+   "title": "Aragorn",
+   "type": "Lord Of The Rings character"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0h21pm",
+   "rise": null,
+   "title": "The New York Times crossword",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01gzm2",
+   "rise": null,
+   "title": "Nora Ephron",
+   "type": "American writer and playwright"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02xhgwq",
+   "rise": null,
+   "title": "Novelist",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07c72",
+   "rise": null,
+   "title": "The Simpsons",
+   "type": "American sitcom"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05s2s",
+   "rise": null,
+   "title": "Plant",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/012crmpf",
+   "rise": null,
+   "title": "The Game Awards",
+   "type": "Award"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01ddmb",
+   "rise": null,
+   "title": "Albuquerque Isotopes",
+   "type": "Baseball team"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01ws2q",
+   "rise": null,
+   "title": "Smokey Bear",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/09cmq",
+   "rise": null,
+   "title": "Museum",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01fsfy",
+   "rise": null,
+   "title": "The Three Musketeers",
+   "type": "Novel by Alexandre Dumas"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01lwmh",
+   "rise": null,
+   "title": "Sacagawea",
+   "type": "Explorer"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01vbvv",
+   "rise": null,
+   "title": "Gendarmerie",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11vkn1dtkc",
+   "rise": null,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0f4s2w",
+   "rise": null,
+   "title": "Vegetable",
+   "type": "Food"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06vwp4",
+   "rise": null,
+   "title": "Son of Frankenstein",
+   "type": "1939 film"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02r3n5t",
+   "rise": null,
+   "title": "Place of birth",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/018tl7",
+   "rise": null,
+   "title": "Competition",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03czv2b",
+   "rise": null,
+   "title": "StarCraft",
+   "type": "Game series"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01l56l",
+   "rise": null,
+   "title": "Landform",
+   "type": "Landform"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03trr",
+   "rise": null,
+   "title": "Isotope",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0hzp_sf",
+   "rise": null,
+   "title": "Bilibili",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03_9r",
+   "rise": 1500,
+   "title": "Japanese",
+   "type": "Spoken language"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03_3d",
+   "rise": 800,
+   "title": "Japan",
+   "type": "Country in East Asia"
+  }
+ ],
+ "seed": "strategy game",
+ "top": [
+  {
+   "mid": "/m/07b7r",
+   "score": 100,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0f1tg",
+   "score": 48,
+   "title": "Strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/015ll",
+   "score": 19,
+   "title": "Board game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/03hf_rm",
+   "score": 16,
+   "title": "Strategy video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0k80c",
+   "score": 6,
+   "title": "Real-time strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07c_l",
+   "score": 6,
+   "title": "Time",
+   "type": "Dimension"
+  },
+  {
+   "mid": "/m/01mtt",
+   "score": 6,
+   "title": "Playing card game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/082cb",
+   "score": 6,
+   "title": "War",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03_9r",
+   "score": 5,
+   "title": "Japanese",
+   "type": "Spoken language"
+  },
+  {
+   "mid": "/m/03_3d",
+   "score": 4,
+   "title": "Japan",
+   "type": "Country in East Asia"
+  },
+  {
+   "mid": "/m/05s94c",
+   "score": 4,
+   "title": "Middle-earth Strategy Battle Game",
+   "type": "Game"
+  },
+  {
+   "mid": "/g/120htn7f",
+   "score": 3,
+   "title": "Real-time computing",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0x27b",
+   "score": 3,
+   "title": "Turn-based strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0434zw",
+   "score": 3,
+   "title": "Strategy guide",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07k2d",
+   "score": 2,
+   "title": "The New York Times",
+   "type": "Newspaper"
+  },
+  {
+   "mid": "/m/01ld0s",
+   "score": 1,
+   "title": "Catchphrase",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0gwlg",
+   "score": 1,
+   "title": "Aragorn",
+   "type": "Lord Of The Rings character"
+  },
+  {
+   "mid": "/m/0h21pm",
+   "score": 1,
+   "title": "The New York Times crossword",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01gzm2",
+   "score": 1,
+   "title": "Nora Ephron",
+   "type": "American writer and playwright"
+  },
+  {
+   "mid": "/m/02xhgwq",
+   "score": 1,
+   "title": "Novelist",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07c72",
+   "score": 1,
+   "title": "The Simpsons",
+   "type": "American sitcom"
+  },
+  {
+   "mid": "/m/05s2s",
+   "score": 1,
+   "title": "Plant",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/012crmpf",
+   "score": 1,
+   "title": "The Game Awards",
+   "type": "Award"
+  },
+  {
+   "mid": "/m/01ddmb",
+   "score": 1,
+   "title": "Albuquerque Isotopes",
+   "type": "Baseball team"
+  },
+  {
+   "mid": "/m/01ws2q",
+   "score": 1,
+   "title": "Smokey Bear",
+   "type": "Topic"
+  }
+ ]
+}

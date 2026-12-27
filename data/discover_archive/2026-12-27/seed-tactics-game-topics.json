@@ -1,0 +1,308 @@
+{
+ "cat": 8,
+ "date": "2026-12-27",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/081gf",
+   "rise": null,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01zsxh",
+   "rise": null,
+   "title": "Skill",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/120z18l3",
+   "rise": null,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0byj4",
+   "rise": null,
+   "title": "Combat",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01l0nb",
+   "rise": null,
+   "title": "Boss",
+   "type": "Video games"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11f66gypwr",
+   "rise": null,
+   "title": "Gears Tactics",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/032qc4",
+   "rise": null,
+   "title": "Fandom",
+   "type": "Website"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/078x4m",
+   "rise": null,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07_ny",
+   "rise": null,
+   "title": "Virtual reality",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02r9zd4",
+   "rise": null,
+   "title": "R-Type Tactics",
+   "type": "Software"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0b38_m",
+   "rise": null,
+   "title": "Real-time tactics",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04951x",
+   "rise": null,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/019qky",
+   "rise": null,
+   "title": "Dragon Quest",
+   "type": "Series"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11qbrjv1tc",
+   "rise": null,
+   "title": "Guide",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/012crmpf",
+   "rise": null,
+   "title": "The Game Awards",
+   "type": "Award"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0434zw",
+   "rise": null,
+   "title": "Strategy guide",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/06fgw",
+   "rise": null,
+   "title": "Robot",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11b77d3kyg",
+   "rise": null,
+   "title": "2025",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11vkn1dtkc",
+   "rise": null,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/0403l3g",
+   "rise": 120,
+   "title": "Role-playing video game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11t79mnn27",
+   "rise": 80,
+   "title": "Tactics Ogre: Reborn",
+   "type": "Video game"
+  }
+ ],
+ "seed": "tactics game",
+ "top": [
+  {
+   "mid": "/m/07rxr",
+   "score": 100,
+   "title": "Tactic",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02ywx",
+   "score": 64,
+   "title": "Final Fantasy",
+   "type": "Series"
+  },
+  {
+   "mid": "/m/0dvp7",
+   "score": 57,
+   "title": "Final Fantasy Tactics",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/081gf",
+   "score": 24,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 20,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01zsxh",
+   "score": 20,
+   "title": "Skill",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/029k91",
+   "score": 18,
+   "title": "Tactics Ogre",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/120z18l3",
+   "score": 15,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "mid": "/m/0byj4",
+   "score": 12,
+   "title": "Combat",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02p7pxx",
+   "score": 12,
+   "title": "Turn-based tactics",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01l0nb",
+   "score": 11,
+   "title": "Boss",
+   "type": "Video games"
+  },
+  {
+   "mid": "/m/0403l3g",
+   "score": 11,
+   "title": "Role-playing video game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11f66gypwr",
+   "score": 11,
+   "title": "Gears Tactics",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11t79mnn27",
+   "score": 11,
+   "title": "Tactics Ogre: Reborn",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/02mz1d",
+   "score": 10,
+   "title": "Review",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03877",
+   "score": 10,
+   "title": "Game Boy Advance",
+   "type": "Video game console"
+  },
+  {
+   "mid": "/m/0f1tg",
+   "score": 10,
+   "title": "Strategy game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/032qc4",
+   "score": 10,
+   "title": "Fandom",
+   "type": "Website"
+  },
+  {
+   "mid": "/m/078x4m",
+   "score": 10,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07_ny",
+   "score": 9,
+   "title": "Virtual reality",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02r9zd4",
+   "score": 8,
+   "title": "R-Type Tactics",
+   "type": "Software"
+  },
+  {
+   "mid": "/m/0b38_m",
+   "score": 8,
+   "title": "Real-time tactics",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/04951x",
+   "score": 7,
+   "title": "Mobile game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/019qky",
+   "score": 6,
+   "title": "Dragon Quest",
+   "type": "Series"
+  },
+  {
+   "mid": "/g/11qbrjv1tc",
+   "score": 6,
+   "title": "Guide",
+   "type": "Topic"
+  }
+ ]
+}

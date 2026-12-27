@@ -1,0 +1,9 @@
+{
+ "cat": 8,
+ "date": "2026-12-27",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [],
+ "seed": "base building game",
+ "top": []
+}

@@ -1,0 +1,181 @@
+{
+ "cat": 8,
+ "date": "2026-12-27",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "ff tactics ivalice chronicles",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "rainbow six tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "team fight tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "tactics arena online",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "space hulk tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "worms galactic tactics",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "worms game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "shadow tactics blades of the shogun",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "fae tactics",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "final fantasy the ivalice chronicles",
+   "rise": 140
+  },
+  {
+   "breakout": false,
+   "query": "gears tactics",
+   "rise": 130
+  },
+  {
+   "breakout": false,
+   "query": "tactics ogre reborn",
+   "rise": 80
+  },
+  {
+   "breakout": false,
+   "query": "team tactics game",
+   "rise": 70
+  },
+  {
+   "breakout": false,
+   "query": "ff tactics",
+   "rise": 50
+  }
+ ],
+ "seed": "tactics game",
+ "top": [
+  {
+   "query": "final fantasy tactics",
+   "score": 100
+  },
+  {
+   "query": "ff tactics",
+   "score": 37
+  },
+  {
+   "query": "chess tactics",
+   "score": 32
+  },
+  {
+   "query": "final fantasy the ivalice chronicles",
+   "score": 24
+  },
+  {
+   "query": "team tactics game",
+   "score": 23
+  },
+  {
+   "query": "tactics ogre reborn",
+   "score": 21
+  },
+  {
+   "query": "gears tactics",
+   "score": 20
+  },
+  {
+   "query": "final fantasy tactics the ivalice chronicles",
+   "score": 19
+  },
+  {
+   "query": "final fantasy tactics advance",
+   "score": 14
+  },
+  {
+   "query": "shadow tactics game",
+   "score": 11
+  },
+  {
+   "query": "shadow tactics",
+   "score": 9
+  },
+  {
+   "query": "star wars tactics game",
+   "score": 8
+  },
+  {
+   "query": "tactics reborn",
+   "score": 6
+  },
+  {
+   "query": "teamfight tactics",
+   "score": 6
+  },
+  {
+   "query": "fallout tactics",
+   "score": 5
+  },
+  {
+   "query": "game boy advance",
+   "score": 3
+  },
+  {
+   "query": "metal slug tactics",
+   "score": 3
+  },
+  {
+   "query": "metal slug",
+   "score": 3
+  },
+  {
+   "query": "final fantasy tactics ps1",
+   "score": 2
+  },
+  {
+   "query": "tactics let us cling together",
+   "score": 2
+  },
+  {
+   "query": "ff tactics ivalice chronicles",
+   "score": 2
+  },
+  {
+   "query": "rainbow six tactics",
+   "score": 2
+  },
+  {
+   "query": "team fight tactics",
+   "score": 1
+  },
+  {
+   "query": "tactics arena online",
+   "score": 1
+  },
+  {
+   "query": "space hulk tactics",
+   "score": 1
+  }
+ ]
+}
