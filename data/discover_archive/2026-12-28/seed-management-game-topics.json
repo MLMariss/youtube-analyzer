@@ -1,0 +1,329 @@
+{
+ "cat": 8,
+ "date": "2026-12-28",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/081gf",
+   "rise": null,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01zsxh",
+   "rise": null,
+   "title": "Skill",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/078x4m",
+   "rise": null,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0c9lk",
+   "rise": null,
+   "title": "User interface",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11vkn1dtkc",
+   "rise": null,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/032qc4",
+   "rise": null,
+   "title": "Fandom",
+   "type": "Website"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01l0nb",
+   "rise": null,
+   "title": "Boss",
+   "type": "Video games"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11b77d3kyg",
+   "rise": null,
+   "title": "2025",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/082hp",
+   "rise": null,
+   "title": "Web browser",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02dpv4",
+   "rise": null,
+   "title": "Gameplay",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11tx9lh0mg",
+   "rise": null,
+   "title": "Counter-Strike 2",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11qbrjv1tc",
+   "rise": null,
+   "title": "Guide",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07s6nbt",
+   "rise": null,
+   "title": "Text",
+   "type": "Literary theory"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11f7bq91sl",
+   "rise": null,
+   "title": "Identity V",
+   "type": "Survival game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/03vgrr",
+   "rise": null,
+   "title": "LinkedIn",
+   "type": "Social networking service"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0kt51",
+   "rise": null,
+   "title": "Health",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04115t2",
+   "rise": null,
+   "title": "Job",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07b_l",
+   "rise": null,
+   "title": "Texas",
+   "type": "US state"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/04rrx",
+   "rise": null,
+   "title": "Michigan",
+   "type": "US state"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01n7q",
+   "rise": null,
+   "title": "California",
+   "type": "US state"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11v0977nkl",
+   "rise": null,
+   "title": "Eggy Party",
+   "type": "Video game"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/120z18l3",
+   "rise": 250,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/012nvrhg",
+   "rise": 90,
+   "title": "Time management game",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/07n4p",
+   "rise": 50,
+   "title": "Time management",
+   "type": "Topic"
+  }
+ ],
+ "seed": "management game",
+ "top": [
+  {
+   "mid": "/m/04_tv",
+   "score": 100,
+   "title": "Management",
+   "type": "Field of study"
+  },
+  {
+   "mid": "/m/085n4",
+   "score": 23,
+   "title": "Website",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/081gf",
+   "score": 14,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/120z18l3",
+   "score": 9,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "mid": "/m/01zsxh",
+   "score": 9,
+   "title": "Skill",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07n4p",
+   "score": 7,
+   "title": "Time management",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07c_l",
+   "score": 7,
+   "title": "Time",
+   "type": "Dimension"
+  },
+  {
+   "mid": "/m/0bwzm",
+   "score": 7,
+   "title": "Simulation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/012nvrhg",
+   "score": 7,
+   "title": "Time management game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/120zjhcx",
+   "score": 6,
+   "title": "Simulation video game",
+   "type": "Game type"
+  },
+  {
+   "mid": "/m/078x4m",
+   "score": 6,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01mf0",
+   "score": 6,
+   "title": "Software",
+   "type": "Software type"
+  },
+  {
+   "mid": "/m/05h2ppk",
+   "score": 6,
+   "title": "Business game",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02q9lq2",
+   "score": 6,
+   "title": "Resource",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0c9lk",
+   "score": 6,
+   "title": "User interface",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/03pty",
+   "score": 6,
+   "title": "Hotel",
+   "type": "Accommodation type"
+  },
+  {
+   "mid": "/m/07b7r",
+   "score": 5,
+   "title": "Strategy",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11vkn1dtkc",
+   "score": 5,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "mid": "/m/032qc4",
+   "score": 4,
+   "title": "Fandom",
+   "type": "Website"
+  },
+  {
+   "mid": "/m/01l0nb",
+   "score": 4,
+   "title": "Boss",
+   "type": "Video games"
+  },
+  {
+   "mid": "/g/11b77d3kyg",
+   "score": 4,
+   "title": "2025",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/082hp",
+   "score": 4,
+   "title": "Web browser",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02dpv4",
+   "score": 4,
+   "title": "Gameplay",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11tx9lh0mg",
+   "score": 3,
+   "title": "Counter-Strike 2",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/11qbrjv1tc",
+   "score": 3,
+   "title": "Guide",
+   "type": "Topic"
+  }
+ ]
+}

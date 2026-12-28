@@ -1,0 +1,204 @@
+{
+ "cat": 8,
+ "date": "2026-12-28",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/01zsxh",
+   "rise": null,
+   "title": "Skill",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/02mk9",
+   "rise": null,
+   "title": "Engine",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/081gf",
+   "rise": null,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11vkn1dtkc",
+   "rise": null,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/015vq3",
+   "rise": null,
+   "title": "Name",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/05c5js",
+   "rise": null,
+   "title": "Internet bot",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01mf0",
+   "rise": null,
+   "title": "Software",
+   "type": "Software type"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0113w81w",
+   "rise": null,
+   "title": "BeamNG",
+   "type": "Company"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/033wsp",
+   "rise": null,
+   "title": "Video game development",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0245b",
+   "rise": null,
+   "title": "Contract",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0d6s7",
+   "rise": null,
+   "title": "End-user license agreement",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/120z18l3",
+   "rise": 90,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/03myz4",
+   "rise": 50,
+   "title": "Steam",
+   "type": "Service"
+  }
+ ],
+ "seed": "automation game",
+ "top": [
+  {
+   "mid": "/m/017cmr",
+   "score": 100,
+   "title": "Automation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0kynfl1",
+   "score": 69,
+   "title": "Automation",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/0k4j",
+   "score": 27,
+   "title": "Car",
+   "type": "Mode of transport"
+  },
+  {
+   "mid": "/m/03myz4",
+   "score": 20,
+   "title": "Steam",
+   "type": "Service"
+  },
+  {
+   "mid": "/m/0mkz",
+   "score": 19,
+   "title": "Artificial intelligence",
+   "type": "Professional field"
+  },
+  {
+   "mid": "/m/01zsxh",
+   "score": 14,
+   "title": "Skill",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/02mk9",
+   "score": 14,
+   "title": "Engine",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/120z18l3",
+   "score": 12,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "mid": "/m/081gf",
+   "score": 10,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11vkn1dtkc",
+   "score": 5,
+   "title": "Delta Force",
+   "type": "2025 video game"
+  },
+  {
+   "mid": "/m/015vq3",
+   "score": 5,
+   "title": "Name",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/05c5js",
+   "score": 4,
+   "title": "Internet bot",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01mf0",
+   "score": 2,
+   "title": "Software",
+   "type": "Software type"
+  },
+  {
+   "mid": "/m/0113w81w",
+   "score": 2,
+   "title": "BeamNG",
+   "type": "Company"
+  },
+  {
+   "mid": "/m/033wsp",
+   "score": 2,
+   "title": "Video game development",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0245b",
+   "score": 1,
+   "title": "Contract",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0d6s7",
+   "score": 1,
+   "title": "End-user license agreement",
+   "type": "Topic"
+  }
+ ]
+}

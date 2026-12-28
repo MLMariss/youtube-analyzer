@@ -1,0 +1,211 @@
+{
+ "cat": 8,
+ "date": "2026-12-28",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "santa's factory game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "factory of games uk",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "rune factory 6",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "story of seasons",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "morrison game factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "idea factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "factory of games discount code",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "encrypted card game uk",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "xbox game pass games",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "best harvest moon game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "bot factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "lovedoll toy factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "serbian factory explosions",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "burlington coat factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "nubby's number factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "bot factory board game",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "gap factory",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "santa factory",
+   "rise": null
+  },
+  {
+   "breakout": false,
+   "query": "charlie and the chocolate factory game",
+   "rise": 140
+  },
+  {
+   "breakout": false,
+   "query": "escape game factory",
+   "rise": 50
+  }
+ ],
+ "seed": "factory game",
+ "top": [
+  {
+   "query": "the game factory",
+   "score": 100
+  },
+  {
+   "query": "factory games",
+   "score": 74
+  },
+  {
+   "query": "rune factory",
+   "score": 38
+  },
+  {
+   "query": "factory of games",
+   "score": 26
+  },
+  {
+   "query": "card factory",
+   "score": 20
+  },
+  {
+   "query": "escape game factory",
+   "score": 14
+  },
+  {
+   "query": "escape game",
+   "score": 14
+  },
+  {
+   "query": "pc factory",
+   "score": 14
+  },
+  {
+   "query": "toy factory",
+   "score": 11
+  },
+  {
+   "query": "rune factory 4",
+   "score": 10
+  },
+  {
+   "query": "cheesecake factory",
+   "score": 9
+  },
+  {
+   "query": "charlie and the chocolate factory game",
+   "score": 8
+  },
+  {
+   "query": "factory balls",
+   "score": 8
+  },
+  {
+   "query": "charlie and the chocolate factory",
+   "score": 7
+  },
+  {
+   "query": "factory balls game",
+   "score": 7
+  },
+  {
+   "query": "encrypted game",
+   "score": 7
+  },
+  {
+   "query": "santa's factory game",
+   "score": 5
+  },
+  {
+   "query": "factory of games uk",
+   "score": 2
+  },
+  {
+   "query": "rune factory 6",
+   "score": 1
+  },
+  {
+   "query": "story of seasons",
+   "score": 1
+  },
+  {
+   "query": "morrison game factory",
+   "score": 1
+  },
+  {
+   "query": "idea factory",
+   "score": 1
+  },
+  {
+   "query": "factory of games discount code",
+   "score": 1
+  },
+  {
+   "query": "encrypted card game uk",
+   "score": 1
+  },
+  {
+   "query": "xbox game pass games",
+   "score": 1
+  }
+ ]
+}

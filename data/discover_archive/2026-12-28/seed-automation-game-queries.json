@@ -1,0 +1,37 @@
+{
+ "cat": 8,
+ "date": "2026-12-28",
+ "kind": "queries",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "query": "engine simulator",
+   "rise": null
+  },
+  {
+   "breakout": true,
+   "query": "ro automation",
+   "rise": null
+  }
+ ],
+ "seed": "automation game",
+ "top": [
+  {
+   "query": "automation the car company tycoon game",
+   "score": 100
+  },
+  {
+   "query": "automation games",
+   "score": 43
+  },
+  {
+   "query": "engine simulator",
+   "score": 1
+  },
+  {
+   "query": "ro automation",
+   "score": 1
+  }
+ ]
+}

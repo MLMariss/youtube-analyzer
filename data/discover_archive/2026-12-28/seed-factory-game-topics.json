@@ -1,0 +1,249 @@
+{
+ "cat": 8,
+ "date": "2026-12-28",
+ "kind": "topics",
+ "range": "today 1-m",
+ "rising": [
+  {
+   "breakout": true,
+   "mid": "/m/081gf",
+   "rise": null,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11qbrjv1tc",
+   "rise": null,
+   "title": "Guide",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01l0nb",
+   "rise": null,
+   "title": "Boss",
+   "type": "Video games"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0cvr2",
+   "rise": null,
+   "title": "Roguelike",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0434zw",
+   "rise": null,
+   "title": "Strategy guide",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0hkf",
+   "rise": null,
+   "title": "Agriculture",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/g/11tx9lh0mg",
+   "rise": null,
+   "title": "Counter-Strike 2",
+   "type": "Video game"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07b_l",
+   "rise": null,
+   "title": "Texas",
+   "type": "US state"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/0kt51",
+   "rise": null,
+   "title": "Health",
+   "type": "Topic"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/07tf8",
+   "rise": null,
+   "title": "University",
+   "type": "School category"
+  },
+  {
+   "breakout": true,
+   "mid": "/m/01zrkr",
+   "rise": null,
+   "title": "Icon",
+   "type": "Computing"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/078x4m",
+   "rise": 550,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/m/017cmr",
+   "rise": 170,
+   "title": "Automation",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/120z18l3",
+   "rise": 150,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/11rst89hs",
+   "rise": 50,
+   "title": "The Cheesecake Factory",
+   "type": "Topic"
+  },
+  {
+   "breakout": false,
+   "mid": "/g/121p6b25",
+   "rise": 50,
+   "title": "Nintendo 3DS",
+   "type": "Video game console"
+  }
+ ],
+ "seed": "factory game",
+ "top": [
+  {
+   "mid": "/m/06ztw50",
+   "score": 100,
+   "title": "Rune Factory",
+   "type": "Game series"
+  },
+  {
+   "mid": "/m/0168g6",
+   "score": 99,
+   "title": "Factory",
+   "type": "Building use"
+  },
+  {
+   "mid": "/m/081gf",
+   "score": 50,
+   "title": "Wiki",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/078x4m",
+   "score": 33,
+   "title": "Location",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/120z18l3",
+   "score": 31,
+   "title": "Company",
+   "type": "Organization type"
+  },
+  {
+   "mid": "/g/11y0558vqd",
+   "score": 27,
+   "title": "Factory Of Games",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/017cmr",
+   "score": 26,
+   "title": "Automation",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/026d4ft",
+   "score": 25,
+   "title": "Factory reset",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11rst89hs",
+   "score": 25,
+   "title": "The Cheesecake Factory",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11lnh36q5w",
+   "score": 24,
+   "title": "Rune Factory: Guardians of Azuma",
+   "type": "Video game"
+  },
+  {
+   "mid": "/g/121p6b25",
+   "score": 23,
+   "title": "Nintendo 3DS",
+   "type": "Video game console"
+  },
+  {
+   "mid": "/g/11qbrjv1tc",
+   "score": 22,
+   "title": "Guide",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/01l0nb",
+   "score": 15,
+   "title": "Boss",
+   "type": "Video games"
+  },
+  {
+   "mid": "/m/0cvr2",
+   "score": 14,
+   "title": "Roguelike",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0434zw",
+   "score": 14,
+   "title": "Strategy guide",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/0hkf",
+   "score": 14,
+   "title": "Agriculture",
+   "type": "Topic"
+  },
+  {
+   "mid": "/g/11tx9lh0mg",
+   "score": 13,
+   "title": "Counter-Strike 2",
+   "type": "Video game"
+  },
+  {
+   "mid": "/m/07b_l",
+   "score": 11,
+   "title": "Texas",
+   "type": "US state"
+  },
+  {
+   "mid": "/m/0kt51",
+   "score": 11,
+   "title": "Health",
+   "type": "Topic"
+  },
+  {
+   "mid": "/m/07tf8",
+   "score": 11,
+   "title": "University",
+   "type": "School category"
+  },
+  {
+   "mid": "/m/01zrkr",
+   "score": 9,
+   "title": "Icon",
+   "type": "Computing"
+  }
+ ]
+}
