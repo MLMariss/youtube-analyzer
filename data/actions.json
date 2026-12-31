@@ -104,6 +104,37 @@
    ],
    "notes": null,
    "results": {
+    "14": {
+     "after": [
+      "2026-12-16",
+      "2026-12-29"
+     ],
+     "before": [
+      "2026-12-01",
+      "2026-12-14"
+     ],
+     "change": -100.0,
+     "ctr": [
+      0.0,
+      0.0
+     ],
+     "impressions": [
+      19,
+      20
+     ],
+     "metric": "search_views",
+     "search_views": [
+      1,
+      0
+     ],
+     "tide": 1.32,
+     "verdict": "too little data",
+     "views": [
+      9,
+      6
+     ],
+     "z": -0.8
+    },
     "7": {
      "after": [
       "2026-12-16",
